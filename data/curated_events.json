@@ -1,0 +1,82 @@
+{
+  "events": [
+    {
+      "id": "popup_dias_rescene_202612",
+      "title": "디아스(DIAS) × 리센느 향수 팝업스토어 [THE OTHER STAGE ACT I]",
+      "description": "매일 10:00 ~ 20:00 운영 · 리센느가 첫 뮤즈로 참여한 디아더스테이지 'ACT I' 협업 향수 4종 시향·체험 팝업스토어 (구매 시 로고 각인 손거울·시향지 키트 증정)",
+      "category": "GOODS_RELEASE",
+      "trustBadge": "POPUP_COLLAB",
+      "startTime": "2026-12-17T01:00:00Z",
+      "endTime": "2026-12-27T11:00:00Z",
+      "isAllDay": true,
+      "location": "서울 성동구 연무장길 성수동 플레이엑스스튜디오",
+      "sourceUrl": "https://popply.co.kr/popup/7002"
+    },
+    {
+      "id": "mnet_sg_261227_withmuu",
+      "title": "RESCENE 2027 SEASON'S GREETINGS [PAGES OF YOUTH] 대면 팬사인회",
+      "description": "위드뮤 공식 2027 시즌그리팅 발매 기념 대면 팬사인회",
+      "category": "FANSIGN",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-27T09:00:00Z",
+      "endTime": "2026-12-27T11:00:00Z",
+      "isAllDay": false,
+      "location": "위드뮤 (WITHMUU)",
+      "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/contents/6af686fbcca8df50a046b605"
+    }
+  ],
+  "feedItems": [
+    {
+      "id": "curated_popup_dias_202612",
+      "sourceChannel": "POPUP_COLLAB",
+      "category": "GOODS",
+      "trustBadge": "POPUP_COLLAB",
+      "title": "[진행 중 팝업] 디아스(DIAS) × 리센느 성수 향수 팝업스토어 (12.17 ~ 12.27)",
+      "summary": "서울 성동구 연무장길 플레이엑스스튜디오 · 매일 10:00~20:00 운영 · 리센느 협업 향수 4종 시향 및 굿즈 증정",
+      "contentUrl": "https://popply.co.kr/popup/7002",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-17T01:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "official_mnet_notice_hub",
+      "sourceChannel": "MNET_PLUS",
+      "category": "NOTICE",
+      "trustBadge": "OFFICIAL",
+      "title": "[Mnet Plus] RESCENE 공식 공지사항 & 스케줄 게시판",
+      "summary": "사전녹화·팬사인회·공식 스케줄 원문 공지 바로가기",
+      "contentUrl": "https://artist.mnetplus.world/main/stg/rescene-official/tag/notice",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "official_instagram_hub",
+      "sourceChannel": "INSTAGRAM",
+      "category": "MEMBER",
+      "trustBadge": "OFFICIAL",
+      "title": "[Instagram] @rescene_official 최신 피드 & 릴스 바로가기",
+      "summary": "리센느 공식 인스타그램 비하인드 포토·릴스·팝업 안내",
+      "contentUrl": "https://www.instagram.com/rescene_official",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "official_x_hub",
+      "sourceChannel": "X_OFFICIAL",
+      "category": "NOTICE",
+      "trustBadge": "OFFICIAL",
+      "title": "[X 공식] @RESCENEofficial 최신 공식 타임라인",
+      "summary": "방송 출근길·티저·콘서트·팝업 속보 공식 X",
+      "contentUrl": "https://x.com/RESCENEofficial",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-23T09:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    }
+  ]
+}

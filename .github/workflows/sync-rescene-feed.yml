@@ -1,0 +1,56 @@
+name: Sync RESCENE Static JSON Feed
+
+on:
+  schedule:
+    - cron: "0 * * * *" # 매시 정각(1시간마다) 자동 수집 및 갱신
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/collect_rescene_data.py"
+      - "data/curated_events.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-rescene-feed
+  cancel-in-progress: false
+
+jobs:
+  collect-and-publish:
+    name: Collect Multi-Source RESCENE Data & Publish JSON
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout data repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install lightweight dependencies
+        run: python3 -m pip install --quiet beautifulsoup4
+
+      - name: Run multi-source RESCENE collector
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 scripts/collect_rescene_data.py \
+            --curated data/curated_events.json \
+            --out-dir data
+
+      - name: Commit and push updated JSON feed
+        run: |
+          git config user.name "rescene-feed-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/bundle.json data/feed.json data/schedules.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "chore(feed): sync RESCENE schedules & news ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push origin main
+          fi
