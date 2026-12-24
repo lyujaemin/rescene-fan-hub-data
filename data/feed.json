@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:25:33Z",
+  "generatedAt": "2026-12-24T22:41:14Z",
   "sources": [
     "YOUTUBE_RSS",
     "BLIP_SCHEDULE",
@@ -400,19 +400,6 @@
       "memberTag": "WONI"
     },
     {
-      "id": "news_5fc1a0515cba",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "리센느 원이, 건강 빨간불 \"감기·발열 증세로 팬사인회 불참\"",
-      "summary": "JTBC · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JM2NwZk5RX1hkOGVHQzdjdFBKT2V2Z1NONHBMR1E5bmpzRW94M290OUM3LUFLZE1IYzg5VFlHOF9icnpIelEyZEJSZVloSWd0ZVpsQQ?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-19T03:51:00Z",
-      "isLive": false,
-      "memberTag": "WONI"
-    },
-    {
       "id": "news_368bb44322d2",
       "sourceChannel": "POPUP_COLLAB",
       "category": "GOODS",
@@ -577,7 +564,7 @@
       "summary": "JTBC · 실시간 기사",
       "contentUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53a1dqUnE3NXJqUDlQazdGOTBld1Y1ZV9ESl9IQmliMEtmNy1WQVRWVmpqU29FLXZlMTdrS015NTRESnhJQWZfd190UTlSZlA2SmJUdQ?oc=5",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-15T08:00:00Z",
+      "publishedAt": "2026-12-15T01:19:00Z",
       "isLive": false,
       "memberTag": null
     },
@@ -621,19 +608,6 @@
       "memberTag": null
     },
     {
-      "id": "news_373292720d00",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "[테크스냅] 쿠팡플레이, 리센느 콘서트 매진에 대전 등 추가 공연",
-      "summary": "연합뉴스 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZVg3MGhHT19QbUdMdFVTd3BJRFJvM1FVQUdXSm13OTE0NWEtVU9XbV85Vi1YMFgtc1NoTFRzNDMxd2wybkwySXQ3ODJtTkdCNVUycmxQTHVZdmPSAWBBVV95cUxPVGJtd016ZUM2ZGhpSWFXek9weGFtN1psajlpMFl6Y29oRXRmYUVEaHhCaGJqNmdUQzhCUTJValV2VHJyRXZLd1Q3WHVTSzBqbHI1d3d3MWVmejBTSjREMGU?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-14T08:00:00Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
       "id": "news_5ba3be0840e1",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
@@ -660,6 +634,19 @@
       "memberTag": null
     },
     {
+      "id": "news_d864c4af2f91",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느, 5분 만에 콘서트 전석 매진⋯대전ㆍ광주ㆍ부산 찾는다",
+      "summary": "이투데이 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1US2VGRGNWdGZVRUlyZl9RdllDYUpWZnN0eldydkFxUG94X2h1N3dBT3M5eWVoTUxOWW5ZaWJaZlBtSFdBNWtVT1hyZVdVZXJKNUQwNQ?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-14T00:20:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
       "id": "yt_JSSeRwunfDI",
       "sourceChannel": "YOUTUBE_WONI",
       "category": "YOUTUBE",
@@ -671,6 +658,19 @@
       "publishedAt": "2026-12-13T08:00:06Z",
       "isLive": false,
       "memberTag": "WONI"
+    },
+    {
+      "id": "news_7658bd2922dc",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "“팬클럽에 암표상이?” 리센느 콘서트 전석 매진됐는데…한 장에 250만 원 ‘팬들 분노’",
+      "summary": "스포츠서울 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16d0dseklPQjVYN1BPOHlJN3Z1M3NHLWRsS3prMU9KdUZ4R1pWdWQ4OTRHN3p4UWZWVndaLVFiWjg2U0lSZnZTWktrejVZS19Nc0JZdkNfenc?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-11T21:44:23Z",
+      "isLive": false,
+      "memberTag": null
     },
     {
       "id": "yt_fnL5kiz1Q6I",
