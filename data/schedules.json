@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:34:26Z",
+  "generatedAt": "2026-12-25T22:40:37Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -658,6 +658,18 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://x.com/CoupangPlay/status/2132267748692787380?a=FZEPyFug7GR299R57u0&s=20"
+    },
+    {
+      "id": "ai_sched_241d254d4eea",
+      "title": "리센느 첫 단독 콘서트 및 추가 공연",
+      "description": "리센느 첫 단독 콘서트 전석 매진 및 대전, 광주, 부산 등 추가 공연 개최",
+      "category": "CONCERT",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-14T01:00:00Z",
+      "endTime": null,
+      "isAllDay": true,
+      "location": "대전, 광주, 부산 외",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3JBSnZUbFJQQmlTdkdkd3NLWFBWQXlmS2RadXZBclVjRE1MUmZrU3ZUMGM0eHZicy1EQnMtY2d2d1RRQlhNU2t3ejVmaDFXSGtudGRUdE1HTkxPMEkxNFN1MFNlUWN5UnMtYmxiakpHcl8yMGphMDFjOEY4MTVwWg?oc=5"
     },
     {
       "id": "blip_1156202",

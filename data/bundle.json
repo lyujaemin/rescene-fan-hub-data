@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T17:34:26Z",
+  "generatedAt": "2026-12-25T22:40:37Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -22,7 +22,7 @@
       "summary": "위드뮤 공식 2027 시즌그리팅 발매 기념 대면 팬사인회",
       "contentUrl": "https://artist.mnetplus.world/main/stg/rescene-official/contents/6af686fbcca8df50a046b605",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-25T16:14:26Z",
+      "publishedAt": "2026-12-25T21:20:37Z",
       "isLive": false,
       "memberTag": null
     },
@@ -35,7 +35,7 @@
       "summary": "2027 RESCENE CONCERT 〈NOTES : BLOOMING〉 IN SEOUL 📌 공연 일정 2027년 2월 19일(금) - 2월 21일(일), 총 3일간 📌 공연 장소 서울 올림픽공원 올림픽홀 *본 공연의 티켓 예매는 쿠팡플레이 모바일 앱을 통해 진행되며, 상세 예매 일정 및 관련 안내 사항은 추후 공개될 예정입니다. 🔗 관련 SNS 링크 https://x.com/CoupangPl",
       "contentUrl": "https://x.com/CoupangPlay/status/2120311020577239430?a=A7oxISr_FSCiksFmpl0&s=20",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-25T15:59:26Z",
+      "publishedAt": "2026-12-25T21:05:37Z",
       "isLive": false,
       "memberTag": null
     },
@@ -352,19 +352,6 @@
       "memberTag": null
     },
     {
-      "id": "news_28ca2624fd65",
-      "sourceChannel": "POPUP_COLLAB",
-      "category": "GOODS",
-      "trustBadge": "POPUP_COLLAB",
-      "title": "세화피앤씨 '리센느 향수 팝업' 오픈",
-      "summary": "주간코스메틱 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LQ0VwOHpLM2dwRk55MWM3M0lpNnR4d3dLWmZpZGlZRnNESU1ydWU0MGgyTi1XSjZZcVlJSk1wV1JmVG9paEFpYnh0THpkZktFVWZNNk5pRS1YekRZcnQ0RjNNRk4xNzBURk5tVUNR?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-21T00:34:35Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
       "id": "news_84772a274dd6",
       "sourceChannel": "POPUP_COLLAB",
       "category": "GOODS",
@@ -677,6 +664,19 @@
       "memberTag": null
     },
     {
+      "id": "news_373292720d00",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "[테크스냅] 쿠팡플레이, 리센느 콘서트 매진에 대전 등 추가 공연",
+      "summary": "연합뉴스 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZVg3MGhHT19QbUdMdFVTd3BJRFJvM1FVQUdXSm13OTE0NWEtVU9XbV85Vi1YMFgtc1NoTFRzNDMxd2wybkwySXQ3ODJtTkdCNVUycmxQTHVZdmPSAWBBVV95cUxPVGJtd016ZUM2ZGhpSWFXek9weGFtN1psajlpMFl6Y29oRXRmYUVEaHhCaGJqNmdUQzhCUTJValV2VHJyRXZLd1Q3WHVTSzBqbHI1d3d3MWVmejBTSjREMGU?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
       "id": "news_5ba3be0840e1",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
@@ -684,6 +684,19 @@
       "title": "[보도자료] 쿠팡플레이·리센느, 첫 단독 콘서트 5분 만에 전석 매진…추가 공연 전격 확정",
       "summary": "쿠팡 뉴스룸 · 실시간 기사",
       "contentUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PYUgtMm9ka2t6N2NaUlhwa0NFVUEwcU9KQXN6NzN3eUhTYmVDUzQzU0hNQ040ODF4eTVGUHZpcEQ2cmJtQ1h1cWN2NERfSTNtNWc?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_6381fa09f7f6",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연",
+      "summary": "뉴시스 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4waDllaW54RFhuQkFrQzNxQnFwQ1FTNUlmOF90U09FMHpPYzdfM2Z5NmR3YkNkU3FEalN2dnlDaklMUWRmTGVEQmY5eEJqTFY2ajJiZGRMR0FMLXJzZ0JwbNIBeEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTQ?oc=5",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-14T08:00:00Z",
       "isLive": false,
@@ -699,19 +712,6 @@
       "contentUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Hb204bmZXVTF4RTkxU3ZaM2lUOW9KOVZaTnFremJhMktrTjdiWDdYT1psRll5WmhESkIydEhjN0JWaU5uR0lWRlNHeV9fWkJpMVFtb0MtbkYxbDJTQzFRYV9PR1djZw?oc=5",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-14T08:00:00Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
-      "id": "news_6381fa09f7f6",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연",
-      "summary": "뉴시스 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTdIBeEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTQ?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-14T05:06:25Z",
       "isLive": false,
       "memberTag": null
     },
@@ -1793,6 +1793,18 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://x.com/CoupangPlay/status/2132267748692787380?a=FZEPyFug7GR299R57u0&s=20"
+    },
+    {
+      "id": "ai_sched_241d254d4eea",
+      "title": "리센느 첫 단독 콘서트 및 추가 공연",
+      "description": "리센느 첫 단독 콘서트 전석 매진 및 대전, 광주, 부산 등 추가 공연 개최",
+      "category": "CONCERT",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-14T01:00:00Z",
+      "endTime": null,
+      "isAllDay": true,
+      "location": "대전, 광주, 부산 외",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3JBSnZUbFJQQmlTdkdkd3NLWFBWQXlmS2RadXZBclVjRE1MUmZrU3ZUMGM0eHZicy1EQnMtY2d2d1RRQlhNU2t3ejVmaDFXSGtudGRUdE1HTkxPMEkxNFN1MFNlUWN5UnMtYmxiakpHcl8yMGphMDFjOEY4MTVwWg?oc=5"
     },
     {
       "id": "blip_1156202",
