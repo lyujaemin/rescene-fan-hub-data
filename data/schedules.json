@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:41:14Z",
+  "generatedAt": "2026-12-25T02:57:55Z",
   "sources": [
     "YOUTUBE_RSS",
     "BLIP_SCHEDULE",
@@ -681,54 +681,6 @@
       "sourceUrl": "https://vt.tiktok.com/ZSGABRsGg/"
     },
     {
-      "id": "sched_yt_ATkhLzmAyLw",
-      "title": "#방찬 #창빈 선배님에게 빠져들지 Do you? @StrayKids",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-15T08:00:39Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/ATkhLzmAyLw"
-    },
-    {
-      "id": "sched_yt_TrUHLIy1nN4",
-      "title": "다음 주가 크리스마스라고?",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-16T07:00:04Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/TrUHLIy1nN4"
-    },
-    {
-      "id": "sched_yt_whb-pGl6IB4",
-      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #KIMCHAEWON 선배님@LESSERAFIM_official",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-16T08:00:25Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/whb-pGl6IB4"
-    },
-    {
-      "id": "sched_yt_WS-DBtdcHHA",
-      "title": "원이🤍리마인🤍리브",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-16T16:44:20Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/watch?v=WS-DBtdcHHA"
-    },
-    {
       "id": "popup_dias_rescene_202612",
       "title": "디아스(DIAS) × 리센느 향수 팝업스토어 [THE OTHER STAGE ACT I]",
       "description": "매일 10:00 ~ 20:00 운영 · 리센느가 첫 뮤즈로 참여한 디아더스테이지 'ACT I' 협업 향수 4종 시향·체험 팝업스토어 (구매 시 로고 각인 손거울·시향지 키트 증정)",
@@ -739,30 +691,6 @@
       "isAllDay": true,
       "location": "서울 성동구 연무장길 성수동 플레이엑스스튜디오",
       "sourceUrl": "https://popply.co.kr/popup/7002"
-    },
-    {
-      "id": "sched_yt_Zoo6GgP7lOU",
-      "title": "오랜만에 돌아온 비지보이 👩‍💻",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-17T07:00:37Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/Zoo6GgP7lOU"
-    },
-    {
-      "id": "sched_yt_k5ksIjQ3_AM",
-      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #리즈 선배님@IVEstarship",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-17T08:00:21Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/k5ksIjQ3_AM"
     },
     {
       "id": "blip_1151906",
@@ -837,18 +765,6 @@
       "sourceUrl": "https://program.imbc.com/hangoutwithyoo"
     },
     {
-      "id": "sched_yt_Jx4BKbQcZvg",
-      "title": "최고 인기스타상 등장 ✨🩶",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-19T11:30:31Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/Jx4BKbQcZvg"
-    },
-    {
       "id": "rem_aae17baedc6a",
       "title": "안원잘부 비하인드 그리고 장기 휴재 공지",
       "description": null,
@@ -885,42 +801,6 @@
       "sourceUrl": "https://www.youtube.com/@rescene_official/live"
     },
     {
-      "id": "sched_yt_19-5vVUSgOQ",
-      "title": "1000 🩷",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-20T10:00:34Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/watch?v=19-5vVUSgOQ"
-    },
-    {
-      "id": "sched_yt_Hi0kFhZi3xE",
-      "title": "RESCENE (리센느) 'PULSE' Album Live",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-20T12:00:03Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/watch?v=Hi0kFhZi3xE"
-    },
-    {
-      "id": "sched_yt_chZQG5Uw4iA",
-      "title": "1001💝",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-21T09:00:20Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/chZQG5Uw4iA"
-    },
-    {
       "id": "blip_1158036",
       "title": "<리무진서비스>",
       "description": "🚨A/S 출동🚨 리무진서비스 248회는 김채원 님, 미나미 님과 함께합니다🚗💕 26. 12. 22. 18:00 KST 🔗 관련 링크 https://www.youtube.com/@KBSKpop",
@@ -933,42 +813,6 @@
       "sourceUrl": "https://www.youtube.com/@KBSKpop"
     },
     {
-      "id": "sched_yt_fb4xQkiElhs",
-      "title": "레미니와 함께 기다리는 크리스마스 🔔",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-23T08:00:00Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/fb4xQkiElhs"
-    },
-    {
-      "id": "sched_yt_4tA-fY4EyNw",
-      "title": "All I want for Christmas is…You 💚",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-23T08:30:10Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/4tA-fY4EyNw"
-    },
-    {
-      "id": "sched_yt_1WYw1CKocoM",
-      "title": "D-2 🎄",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-23T09:00:25Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/1WYw1CKocoM"
-    },
-    {
       "id": "blip_1159785",
       "title": "<2026 KGMA Behind>",
       "description": "🔗 관련 링크 https://youtu.be/DoXIBnYtsJs",
@@ -977,7 +821,7 @@
       "startTime": "2026-12-23T11:00:00Z",
       "endTime": "2026-12-23T11:03:00Z",
       "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
+      "location": null,
       "sourceUrl": "https://youtu.be/DoXIBnYtsJs"
     },
     {
@@ -1003,18 +847,6 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://www.youtube.com/@SBSKPOP"
-    },
-    {
-      "id": "sched_yt_dmSJthxsIX0",
-      "title": "Break it down 🧑‍🎄",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-24T11:00:14Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/dmSJthxsIX0"
     },
     {
       "id": "blip_1155239",
