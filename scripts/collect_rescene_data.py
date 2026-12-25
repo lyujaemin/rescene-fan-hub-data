@@ -757,7 +757,9 @@ def collect_official_store_products(now_kst: datetime) -> list[dict[str, Any]]:
 
     for target in targets:
         try:
-            raw_html = http_get_text(target["url"], timeout=15)
+            req = urllib.request.Request(target["url"], headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                raw_html = resp.read().decode("utf-8", errors="ignore")
         except Exception as exc:
             print(f"[WARN] Official store fetch failed ({target['label']}): {exc}")
             continue
