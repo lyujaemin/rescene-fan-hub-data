@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-25T15:24:10Z",
+  "generatedAt": "2026-12-25T15:34:36Z",
   "sources": [
     "YOUTUBE_RSS",
     "BLIP_SCHEDULE",
     "OFFICIAL_CALENDAR",
     "GOOGLE_NEWS_RSS",
-    "POPUP_CURATED"
+    "GEMINI_AI",
+    "POPUP_CURATED",
+    "OFFICIAL_SNS_LINKS"
   ],
   "events": [
     {
