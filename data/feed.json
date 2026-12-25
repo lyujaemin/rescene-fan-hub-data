@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:57:55Z",
+  "generatedAt": "2026-12-25T10:14:34Z",
   "sources": [
     "YOUTUBE_RSS",
     "BLIP_SCHEDULE",
@@ -10,6 +10,58 @@
   "liveBanner": null,
   "items": [
     {
+      "id": "yt_kIgkmCKHPn0",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "Perfect 리센느 등장 🖤",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/kIgkmCKHPn0",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/kIgkmCKHPn0/hqdefault.jpg",
+      "publishedAt": "2026-12-25T09:00:08Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_ByvEqpObShk",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "산타 할아버지 안 오시면 흥입니다 😤",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/ByvEqpObShk",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/ByvEqpObShk/hqdefault.jpg",
+      "publishedAt": "2026-12-25T06:00:06Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_1lplrn-CZW4",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "[Special Clip] RESCENE (리센느) 2026 크리스마스 인사ㅣChristmas Message 💌",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/watch?v=1lplrn-CZW4",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/1lplrn-CZW4/hqdefault.jpg",
+      "publishedAt": "2026-12-25T02:59:09Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_dmSJthxsIX0",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "Break it down 🧑‍🎄",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/dmSJthxsIX0",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/dmSJthxsIX0/hqdefault.jpg",
+      "publishedAt": "2026-12-24T11:00:14Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
       "id": "news_b72cbf7374b6",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
@@ -19,19 +71,6 @@
       "contentUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fb0x3akpGWkplV2g0TVB4OG0yX2gzaXdQQmJoQTNNbDY5VHdDRzkwT2pmdzNET3V3NDJlUll1NmMtZGNIREdETHVHcDdHMFhMWktJdnNjblZlV0E?oc=5",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-24T05:08:00Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
-      "id": "news_7386cbe706fd",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "[단독] 리센느 \"MC부터 4관왕, 프로듀서상까지..KGMA, 절대 못 잊죠\" [IS인터뷰]",
-      "summary": "일간스포츠 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iNHBoUXk1WGNCcmNwamlRbXpPekdBUVR4aVNITzJtRjNBbklmZnRVLTZ0Zy1SOW9FUXE3MVhnRWhlLWhqTEhfbF9lV1B6Nkhtak9rclJPVFJrNDg?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-24T05:04:00Z",
       "isLive": false,
       "memberTag": null
     },
@@ -62,6 +101,32 @@
       "memberTag": null
     },
     {
+      "id": "yt_DoXIBnYtsJs",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "RESCENE (리센느) 2026 KGMA Behind",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/watch?v=DoXIBnYtsJs",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/DoXIBnYtsJs/hqdefault.jpg",
+      "publishedAt": "2026-12-23T11:00:10Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_1WYw1CKocoM",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "D-2 🎄",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/1WYw1CKocoM",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/1WYw1CKocoM/hqdefault.jpg",
+      "publishedAt": "2026-12-23T09:00:25Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
       "id": "official_x_hub",
       "sourceChannel": "X_OFFICIAL",
       "category": "NOTICE",
@@ -71,6 +136,32 @@
       "contentUrl": "https://x.com/RESCENEofficial",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-23T09:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_4tA-fY4EyNw",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "All I want for Christmas is…You 💚",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/4tA-fY4EyNw",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/4tA-fY4EyNw/hqdefault.jpg",
+      "publishedAt": "2026-12-23T08:30:10Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_fb4xQkiElhs",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "레미니와 함께 기다리는 크리스마스 🔔",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/fb4xQkiElhs",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/fb4xQkiElhs/hqdefault.jpg",
+      "publishedAt": "2026-12-23T08:00:00Z",
       "isLive": false,
       "memberTag": null
     },
@@ -140,6 +231,19 @@
       "memberTag": null
     },
     {
+      "id": "yt_chZQG5Uw4iA",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "1001💝",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/chZQG5Uw4iA",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/chZQG5Uw4iA/hqdefault.jpg",
+      "publishedAt": "2026-12-21T09:00:20Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
       "id": "news_c236c253689b",
       "sourceChannel": "POPUP_COLLAB",
       "category": "GOODS",
@@ -205,6 +309,32 @@
       "memberTag": null
     },
     {
+      "id": "yt_Hi0kFhZi3xE",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "RESCENE (리센느) 'PULSE' Album Live",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/watch?v=Hi0kFhZi3xE",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/Hi0kFhZi3xE/hqdefault.jpg",
+      "publishedAt": "2026-12-20T12:00:03Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_19-5vVUSgOQ",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "1000 🩷",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/watch?v=19-5vVUSgOQ",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/19-5vVUSgOQ/hqdefault.jpg",
+      "publishedAt": "2026-12-20T10:00:34Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
       "id": "yt_AGNx3m1KJOQ",
       "sourceChannel": "YOUTUBE_WONI",
       "category": "YOUTUBE",
@@ -216,6 +346,19 @@
       "publishedAt": "2026-12-20T08:30:09Z",
       "isLive": false,
       "memberTag": "WONI"
+    },
+    {
+      "id": "yt_Jx4BKbQcZvg",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "최고 인기스타상 등장 ✨🩶",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/Jx4BKbQcZvg",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/Jx4BKbQcZvg/hqdefault.jpg",
+      "publishedAt": "2026-12-19T11:30:31Z",
+      "isLive": false,
+      "memberTag": null
     },
     {
       "id": "news_b4f79ce8abf7",
@@ -242,19 +385,6 @@
       "publishedAt": "2026-12-19T05:20:42Z",
       "isLive": false,
       "memberTag": "WONI"
-    },
-    {
-      "id": "news_c148e8f578a3",
-      "sourceChannel": "POPUP_COLLAB",
-      "category": "GOODS",
-      "trustBadge": "POPUP_COLLAB",
-      "title": "‘리센느 향수’ 성수동 홀리다! 리센느의 ‘디 아더 스테이지 x 리센스’ 팝업스토어 인기만점",
-      "summary": "패션엔 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jSldCVFY0UjlSV25mQUpKM1ZsOTdmR1JjMllyTzRuYV8ySndXZFd2NTBGaXFjWVZFekF5Um0tMHBldzNCaHVtWk11LVBnalRnX0kxeTB3bEp6RVZqNWY1TGozR1dvNGZoZUZvUldOcjNPQkZDTGNz?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-19T05:11:39Z",
-      "isLive": false,
-      "memberTag": null
     },
     {
       "id": "news_0759265715a0",
@@ -348,6 +478,32 @@
       "memberTag": null
     },
     {
+      "id": "yt_k5ksIjQ3_AM",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #리즈 선배님@IVEstarship",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/k5ksIjQ3_AM",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/k5ksIjQ3_AM/hqdefault.jpg",
+      "publishedAt": "2026-12-17T08:00:21Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_Zoo6GgP7lOU",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "오랜만에 돌아온 비지보이 👩‍💻",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/Zoo6GgP7lOU",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/Zoo6GgP7lOU/hqdefault.jpg",
+      "publishedAt": "2026-12-17T07:00:37Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
       "id": "curated_popup_dias_202612",
       "sourceChannel": "POPUP_COLLAB",
       "category": "GOODS",
@@ -357,6 +513,19 @@
       "contentUrl": "https://popply.co.kr/popup/7002",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-17T01:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_WS-DBtdcHHA",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "원이🤍리마인🤍리브",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/watch?v=WS-DBtdcHHA",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/WS-DBtdcHHA/hqdefault.jpg",
+      "publishedAt": "2026-12-16T16:44:20Z",
       "isLive": false,
       "memberTag": null
     },
@@ -439,6 +608,19 @@
       "memberTag": null
     },
     {
+      "id": "news_932150b5a619",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느, 첫 단독 콘서트 5분컷 '전석 매진'…대전·광주·부산 공연 추가",
+      "summary": "싱글리스트 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Hb204bmZXVTF4RTkxU3ZaM2lUOW9KOVZaTnFremJhMktrTjdiWDdYT1psRll5WmhESkIydEhjN0JWaU5uR0lWRlNHeV9fWkJpMVFtb0MtbkYxbDJTQzFRYV9PR1djZw?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
       "id": "news_6381fa09f7f6",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
@@ -448,6 +630,19 @@
       "contentUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTdIBeEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTQ?oc=5",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-14T05:06:25Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_d864c4af2f91",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느, 5분 만에 콘서트 전석 매진⋯대전ㆍ광주ㆍ부산 찾는다",
+      "summary": "이투데이 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1US2VGRGNWdGZVRUlyZl9RdllDYUpWZnN0eldydkFxUG94X2h1N3dBT3M5eWVoTUxOWW5ZaWJaZlBtSFdBNWtVT1hyZVdVZXJKNUQwNQ?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-14T00:20:00Z",
       "isLive": false,
       "memberTag": null
     },
@@ -473,7 +668,7 @@
       "summary": "스포츠서울 · 실시간 기사",
       "contentUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16d0dseklPQjVYN1BPOHlJN3Z1M3NHLWRsS3prMU9KdUZ4R1pWdWQ4OTRHN3p4UWZWVndaLVFiWjg2U0lSZnZTWktrejVZS19Nc0JZdkNfenc?oc=5",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-11T21:44:23Z",
+      "publishedAt": "2026-12-12T08:00:00Z",
       "isLive": false,
       "memberTag": null
     },
