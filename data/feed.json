@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:14:34Z",
+  "generatedAt": "2026-12-25T15:24:10Z",
   "sources": [
     "YOUTUBE_RSS",
     "BLIP_SCHEDULE",
@@ -9,6 +9,19 @@
   ],
   "liveBanner": null,
   "items": [
+    {
+      "id": "yt__Mn-LZbz9X8",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "Merry Christmas REMINE🎄☃️",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/_Mn-LZbz9X8",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/_Mn-LZbz9X8/hqdefault.jpg",
+      "publishedAt": "2026-12-25T12:00:24Z",
+      "isLive": false,
+      "memberTag": null
+    },
     {
       "id": "yt_kIgkmCKHPn0",
       "sourceChannel": "YOUTUBE_OFFICIAL",
@@ -513,19 +526,6 @@
       "contentUrl": "https://popply.co.kr/popup/7002",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-17T01:00:00Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
-      "id": "yt_WS-DBtdcHHA",
-      "sourceChannel": "YOUTUBE_OFFICIAL",
-      "category": "YOUTUBE",
-      "trustBadge": "OFFICIAL",
-      "title": "원이🤍리마인🤍리브",
-      "summary": "RESCENE 공식 유튜브",
-      "contentUrl": "https://www.youtube.com/watch?v=WS-DBtdcHHA",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/WS-DBtdcHHA/hqdefault.jpg",
-      "publishedAt": "2026-12-16T16:44:20Z",
       "isLive": false,
       "memberTag": null
     },

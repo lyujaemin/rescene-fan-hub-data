@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:14:34Z",
+  "generatedAt": "2026-12-25T15:24:10Z",
   "sources": [
     "YOUTUBE_RSS",
     "BLIP_SCHEDULE",
@@ -681,18 +681,6 @@
       "sourceUrl": "https://vt.tiktok.com/ZSGABRsGg/"
     },
     {
-      "id": "sched_yt_WS-DBtdcHHA",
-      "title": "원이🤍리마인🤍리브",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-16T16:44:20Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/watch?v=WS-DBtdcHHA"
-    },
-    {
       "id": "popup_dias_rescene_202612",
       "title": "디아스(DIAS) × 리센느 향수 팝업스토어 [THE OTHER STAGE ACT I]",
       "description": "매일 10:00 ~ 20:00 운영 · 리센느가 첫 뮤즈로 참여한 디아더스테이지 'ACT I' 협업 향수 4종 시향·체험 팝업스토어 (구매 시 로고 각인 손거울·시향지 키트 증정)",
@@ -1027,6 +1015,18 @@
       "isAllDay": false,
       "location": "RESCENE 공식 유튜브",
       "sourceUrl": "https://www.youtube.com/shorts/kIgkmCKHPn0"
+    },
+    {
+      "id": "sched_yt__Mn-LZbz9X8",
+      "title": "Merry Christmas REMINE🎄☃️",
+      "description": "RESCENE 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-25T12:00:24Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "RESCENE 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/_Mn-LZbz9X8"
     },
     {
       "id": "blip_1155239",
