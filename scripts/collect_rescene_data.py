@@ -615,7 +615,7 @@ def extract_events_with_gemini_helium(
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {
                 "maxOutputTokens": 4096,
-                "thinkingConfig": {"thinkingLevel": "LOW"},
+                "thinkingConfig": {"thinkingLevel": "MINIMAL"},
                 "responseMimeType": "application/json",
             },
         }
@@ -631,7 +631,7 @@ def extract_events_with_gemini_helium(
             },
             method="POST",
         )
-        with urllib.request.urlopen(req, timeout=45) as resp:
+        with urllib.request.urlopen(req, timeout=90) as resp:
             payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
 
         parts = payload.get("candidates", [{}])[0].get("content", {}).get("parts", [])
@@ -640,6 +640,7 @@ def extract_events_with_gemini_helium(
         ).strip()
         m = re.search(r"\[[\s\S]*\]", text)
         if not m:
+            print("[OK] Gemini Helium responded (0 extractable dated events in current headlines)")
             return []
         parsed = json.loads(m.group(0))
         out: list[dict[str, Any]] = []
@@ -670,7 +671,16 @@ def extract_events_with_gemini_helium(
                     "sourceUrl": entry.get("sourceUrl") or None,
                 }
             )
+        print(f"[OK] Gemini Helium API key verified! Extracted {len(out)} dated event(s) from press headlines.")
         return out
+    except urllib.error.HTTPError as exc:
+        err_body = ""
+        try:
+            err_body = exc.read().decode("utf-8", errors="ignore")[:300]
+        except Exception:
+            pass
+        print(f"[WARN] Gemini Helium HTTP {exc.code}: {err_body}")
+        return []
     except Exception as exc:
         print(f"[WARN] Gemini Helium extraction skipped: {exc}")
         return []
