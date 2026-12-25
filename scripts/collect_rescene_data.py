@@ -763,25 +763,29 @@ def collect_official_store_products(now_kst: datetime) -> list[dict[str, Any]]:
             continue
 
         extracted: list[dict[str, Any]] = []
-        for m in re.finditer(r'<li[^>]+id="anchorBoxId_(\d+)"[^>]*>(.*?)</li>', raw_html, re.S):
-            pid, block = m.group(1), m.group(2)
+        blocks = re.split(r'(?=<li[^>]+id="anchorBoxId_\d+")', raw_html)
+        for chunk in blocks[1:]:
+            block = chunk[:3200]
+            pid_m = re.search(r'anchorBoxId_(\d+)', block)
             href_m = re.search(r'href="(/product/[^"]+)"', block)
-            if not href_m:
+            if not pid_m or not href_m:
                 continue
+            pid = pid_m.group(1)
             product_url = _normalize_url(target["base"], href_m.group(1))
             if not product_url:
                 continue
 
             img_url: str | None = None
             title = ""
-            img_m1 = re.search(r'<img[^>]+src="([^"]*(?:product|cafe24)[^"]+)"[^>]*alt="([^"]*)"', block, re.I)
-            img_m2 = re.search(r'<img[^>]+alt="([^"]*)"[^>]+src="([^"]*(?:product|cafe24)[^"]+)"', block, re.I)
-            if img_m1:
-                img_url = _normalize_url(target["base"], img_m1.group(1))
-                title = html.unescape(img_m1.group(2)).strip()
-            elif img_m2:
-                title = html.unescape(img_m2.group(1)).strip()
-                img_url = _normalize_url(target["base"], img_m2.group(2))
+            img_tag_m = re.search(r'<img[^>]+(?:product|cafe24)[^>]*>', block, re.I)
+            if img_tag_m:
+                tag = img_tag_m.group(0)
+                src_m = re.search(r'src="([^"]+)"', tag, re.I)
+                alt_m = re.search(r'alt="([^"]+)"', tag, re.I)
+                if src_m:
+                    img_url = _normalize_url(target["base"], src_m.group(1))
+                if alt_m:
+                    title = html.unescape(alt_m.group(1)).strip()
 
             if not title:
                 name_m = re.search(r'class="name"[^>]*>.*?<a[^>]*>(.*?)</a>', block, re.S | re.I)
@@ -818,41 +822,6 @@ def collect_official_store_products(now_kst: datetime) -> list[dict[str, Any]]:
                     "memberTag": target["default_member"] or detect_single_member(title),
                 }
             )
-
-        if not extracted:
-            for m in re.finditer(
-                r'<a[^>]+href="(/product/[^/"]+/(\d+)/[^"]*)"[^>]*>\s*<img[^>]+src="([^"]+)"[^>]+alt="([^"]+)"',
-                raw_html,
-                re.I | re.S,
-            ):
-                href, pid, raw_img, raw_alt = m.group(1), m.group(2), m.group(3), m.group(4)
-                fid = f"store_{target['store_id']}_{pid}"
-                if fid in seen_ids:
-                    continue
-                seen_ids.add(fid)
-                product_url = _normalize_url(target["base"], href)
-                img_url = _normalize_url(target["base"], raw_img)
-                title = html.unescape(raw_alt).strip()
-                if not product_url or not title:
-                    continue
-                pub_dt = _parse_cafe24_date_from_img(img_url or "", now_kst - timedelta(days=2))
-                if pub_dt > now_kst:
-                    pub_dt = now_kst
-                extracted.append(
-                    {
-                        "id": fid,
-                        "sourceChannel": "POPUP_COLLAB",
-                        "category": "GOODS",
-                        "trustBadge": "OFFICIAL",
-                        "title": f"[{target['label']}] {title}",
-                        "summary": f"{target['label']} 공식 MD 상품",
-                        "contentUrl": product_url,
-                        "thumbnailUrl": img_url,
-                        "publishedAt": iso_utc(pub_dt),
-                        "isLive": False,
-                        "memberTag": target["default_member"] or detect_single_member(title),
-                    }
-                )
 
         extracted.sort(key=lambda x: (x["publishedAt"], x["id"]), reverse=True)
         items.extend(extracted[: target["limit"]])
