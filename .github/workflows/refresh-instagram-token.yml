@@ -1,0 +1,49 @@
+name: Refresh Meta Instagram Long-Lived Token
+
+on:
+  schedule:
+    # 매월 1일, 15일 03:00 UTC (60일 만료 전 자동 갱신)
+    - cron: "0 3 1,15 * *"
+  workflow_dispatch:
+
+jobs:
+  refresh-ig-token:
+    name: Refresh Instagram Business Discovery Token
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Exchange long-lived Meta token and update secret
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          GH_SECRET_PAT: ${{ secrets.GH_SECRET_PAT }}
+        run: |
+          if [[ -z "${IG_ACCESS_TOKEN}" || -z "${META_APP_ID}" || -z "${META_APP_SECRET}" ]]; then
+            echo "IG_ACCESS_TOKEN / META_APP_ID / META_APP_SECRET not configured yet. Skipping refresh."
+            exit 0
+          fi
+
+          RESP=$(curl -fsSL -G "https://graph.facebook.com/v22.0/oauth/access_token" \
+            --data-urlencode "grant_type=fb_exchange_token" \
+            --data-urlencode "client_id=${META_APP_ID}" \
+            --data-urlencode "client_secret=${META_APP_SECRET}" \
+            --data-urlencode "fb_exchange_token=${IG_ACCESS_TOKEN}")
+
+          NEW_TOKEN=$(echo "${RESP}" | jq -r '.access_token // empty')
+          EXPIRES_IN=$(echo "${RESP}" | jq -r '.expires_in // "unknown"')
+
+          if [[ -z "${NEW_TOKEN}" ]]; then
+            echo "::error::Failed to refresh Instagram token. Check Meta App ID/Secret or re-generate a token in Graph API Explorer."
+            exit 1
+          fi
+
+          echo "::add-mask::${NEW_TOKEN}"
+          echo "Successfully refreshed long-lived Meta token (expires_in=${EXPIRES_IN}s)."
+
+          if [[ -n "${GH_SECRET_PAT}" ]]; then
+            echo "${NEW_TOKEN}" | GH_TOKEN="${GH_SECRET_PAT}" gh secret set IG_ACCESS_TOKEN -R "${GITHUB_REPOSITORY}"
+            echo "Updated IG_ACCESS_TOKEN repository secret automatically!"
+          else
+            echo "::notice::Token exchange succeeded, but GH_SECRET_PAT is not set so the secret could not be written back automatically. Add a fine-grained PAT (Actions Secrets: Read and write) as GH_SECRET_PAT to enable zero-touch 60-day renewal."
+          fi

@@ -21,9 +21,12 @@ from __future__ import annotations
 import argparse
 import email.utils
 import hashlib
+import html
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -609,81 +612,412 @@ def extract_events_with_gemini_helium(
 [헤드라인 목록]
 {headlines_block}
 """
-    endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
-    body = json.dumps(
+    models_to_try = [
+        ("gemini-helium", 0.0),
+        ("gemini-helium", 2.5),
+        ("gemini-3.5-flash-lite", 1.0),
+    ]
+
+    for idx, (model_id, delay_sec) in enumerate(models_to_try):
+        if delay_sec > 0:
+            time.sleep(delay_sec)
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent"
+        body = json.dumps(
+            {
+                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                "generationConfig": {
+                    "maxOutputTokens": 4096,
+                    "thinkingConfig": {"thinkingLevel": "MINIMAL"},
+                    "responseMimeType": "application/json",
+                },
+            }
+        ).encode("utf-8")
+
+        try:
+            req = urllib.request.Request(
+                endpoint,
+                data=body,
+                headers={
+                    "x-goog-api-key": api_key,
+                    "Content-Type": "application/json",
+                },
+                method="POST",
+            )
+            with urllib.request.urlopen(req, timeout=75) as resp:
+                payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
+
+            parts = payload.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            text = "\n".join(
+                p.get("text", "") for p in parts if not p.get("thought") and isinstance(p.get("text"), str)
+            ).strip()
+            m = re.search(r"\[[\s\S]*\]", text)
+            if not m:
+                print(f"[OK] Gemini ({model_id}) responded (0 extractable dated events in current headlines)")
+                return []
+            parsed = json.loads(m.group(0))
+            out: list[dict[str, Any]] = []
+            for entry in parsed:
+                if not isinstance(entry, dict):
+                    continue
+                title = str(entry.get("title") or "").strip()
+                s_raw = str(entry.get("startDate") or "").strip()
+                e_raw = str(entry.get("endDate") or "").strip()
+                if not title or not re.match(r"^\d{4}-\d{2}-\d{2}$", s_raw):
+                    continue
+                s_dt = datetime.strptime(s_raw, "%Y-%m-%d").replace(hour=10, tzinfo=KST)
+                e_dt = None
+                if re.match(r"^\d{4}-\d{2}-\d{2}$", e_raw):
+                    e_dt = datetime.strptime(e_raw, "%Y-%m-%d").replace(hour=20, tzinfo=KST)
+                eid = hashlib.md5(f"ai_{s_raw}_{normalize_title_key(title)}".encode()).hexdigest()[:12]
+                out.append(
+                    {
+                        "id": f"ai_sched_{eid}",
+                        "title": title,
+                        "description": str(entry.get("description") or "").strip() or None,
+                        "category": entry.get("category") or classify_schedule_category(title),
+                        "trustBadge": entry.get("trustBadge") or "NEWS",
+                        "startTime": iso_utc(s_dt),
+                        "endTime": iso_utc(e_dt) if e_dt and e_dt >= s_dt else None,
+                        "isAllDay": True,
+                        "location": entry.get("location") or None,
+                        "sourceUrl": entry.get("sourceUrl") or None,
+                    }
+                )
+            print(f"[OK] Gemini ({model_id}) verified! Extracted {len(out)} dated event(s) from press headlines.")
+            return out
+        except urllib.error.HTTPError as exc:
+            err_body = ""
+            try:
+                err_body = exc.read().decode("utf-8", errors="ignore")[:300]
+            except Exception:
+                pass
+            print(f"[WARN] Gemini ({model_id}) attempt {idx + 1} HTTP {exc.code}: {err_body}")
+            if exc.code in (400, 401, 403):
+                return []
+        except Exception as exc:
+            print(f"[WARN] Gemini ({model_id}) attempt {idx + 1} failed: {exc}")
+
+    return []
+
+
+# ---------------------------------------------------------------------------
+# 5B. Official Online Store Product Detector (reministore.com & helloiamwoni.com)
+# ---------------------------------------------------------------------------
+def _parse_cafe24_date_from_img(img_url: str, fallback_dt: datetime) -> datetime:
+    m8 = re.search(r"/(20\d{2})(\d{2})(\d{2})/", img_url)
+    if m8:
+        try:
+            return datetime(int(m8.group(1)), int(m8.group(2)), int(m8.group(3)), 10, 0, tzinfo=KST)
+        except ValueError:
+            pass
+    m6 = re.search(r"/(20\d{2})(\d{2})/", img_url)
+    if m6:
+        try:
+            return datetime(int(m6.group(1)), int(m6.group(2)), 1, 10, 0, tzinfo=KST)
+        except ValueError:
+            pass
+    return fallback_dt
+
+
+def _normalize_url(base: str, raw: str | None) -> str | None:
+    if not raw:
+        return None
+    val = html.unescape(raw).strip()
+    if val.startswith("//"):
+        return "https:" + val
+    if val.startswith("/"):
+        return base.rstrip("/") + val
+    if val.startswith("http"):
+        return val
+    return None
+
+
+def collect_official_store_products(now_kst: datetime) -> list[dict[str, Any]]:
+    targets = [
         {
-            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {
-                "maxOutputTokens": 4096,
-                "thinkingConfig": {"thinkingLevel": "MINIMAL"},
-                "responseMimeType": "application/json",
-            },
-        }
-    ).encode("utf-8")
+            "store_id": "remini",
+            "label": "레미니 스토어",
+            "base": "https://reministore.com",
+            "url": "https://reministore.com/",
+            "default_member": None,
+            "limit": 8,
+        },
+        {
+            "store_id": "woni",
+            "label": "안원잘부 공식몰",
+            "base": "https://helloiamwoni.com",
+            "url": "https://helloiamwoni.com/product/list.html?cate_no=42",
+            "default_member": "WONI",
+            "limit": 8,
+        },
+    ]
 
-    try:
-        req = urllib.request.Request(
-            endpoint,
-            data=body,
-            headers={
-                "x-goog-api-key": api_key,
-                "Content-Type": "application/json",
-            },
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=90) as resp:
-            payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
+    items: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
 
-        parts = payload.get("candidates", [{}])[0].get("content", {}).get("parts", [])
-        text = "\n".join(
-            p.get("text", "") for p in parts if not p.get("thought") and isinstance(p.get("text"), str)
-        ).strip()
-        m = re.search(r"\[[\s\S]*\]", text)
-        if not m:
-            print("[OK] Gemini Helium responded (0 extractable dated events in current headlines)")
-            return []
-        parsed = json.loads(m.group(0))
-        out: list[dict[str, Any]] = []
-        for entry in parsed:
-            if not isinstance(entry, dict):
+    for target in targets:
+        try:
+            raw_html = http_get_text(target["url"], timeout=15)
+        except Exception as exc:
+            print(f"[WARN] Official store fetch failed ({target['label']}): {exc}")
+            continue
+
+        extracted: list[dict[str, Any]] = []
+        for m in re.finditer(r'<li[^>]+id="anchorBoxId_(\d+)"[^>]*>(.*?)</li>', raw_html, re.S):
+            pid, block = m.group(1), m.group(2)
+            href_m = re.search(r'href="(/product/[^"]+)"', block)
+            if not href_m:
                 continue
-            title = str(entry.get("title") or "").strip()
-            s_raw = str(entry.get("startDate") or "").strip()
-            e_raw = str(entry.get("endDate") or "").strip()
-            if not title or not re.match(r"^\d{4}-\d{2}-\d{2}$", s_raw):
+            product_url = _normalize_url(target["base"], href_m.group(1))
+            if not product_url:
                 continue
-            s_dt = datetime.strptime(s_raw, "%Y-%m-%d").replace(hour=10, tzinfo=KST)
-            e_dt = None
-            if re.match(r"^\d{4}-\d{2}-\d{2}$", e_raw):
-                e_dt = datetime.strptime(e_raw, "%Y-%m-%d").replace(hour=20, tzinfo=KST)
-            eid = hashlib.md5(f"ai_{s_raw}_{normalize_title_key(title)}".encode()).hexdigest()[:12]
-            out.append(
+
+            img_url: str | None = None
+            title = ""
+            img_m1 = re.search(r'<img[^>]+src="([^"]*(?:product|cafe24)[^"]+)"[^>]*alt="([^"]*)"', block, re.I)
+            img_m2 = re.search(r'<img[^>]+alt="([^"]*)"[^>]+src="([^"]*(?:product|cafe24)[^"]+)"', block, re.I)
+            if img_m1:
+                img_url = _normalize_url(target["base"], img_m1.group(1))
+                title = html.unescape(img_m1.group(2)).strip()
+            elif img_m2:
+                title = html.unescape(img_m2.group(1)).strip()
+                img_url = _normalize_url(target["base"], img_m2.group(2))
+
+            if not title:
+                name_m = re.search(r'class="name"[^>]*>.*?<a[^>]*>(.*?)</a>', block, re.S | re.I)
+                if name_m:
+                    title = re.sub(r"<[^>]+>", " ", name_m.group(1))
+                    title = re.sub(r"^\s*상품명\s*:\s*", "", html.unescape(title)).strip()
+
+            if not title or len(title) < 2:
+                continue
+
+            price_m = re.search(r"([\d,]+)\s*원", block)
+            price_str = f" · {price_m.group(0)}" if price_m else ""
+            fid = f"store_{target['store_id']}_{pid}"
+            if fid in seen_ids:
+                continue
+            seen_ids.add(fid)
+
+            pub_dt = _parse_cafe24_date_from_img(img_url or "", now_kst - timedelta(days=2))
+            if pub_dt > now_kst:
+                pub_dt = now_kst
+
+            extracted.append(
                 {
-                    "id": f"ai_sched_{eid}",
-                    "title": title,
-                    "description": str(entry.get("description") or "").strip() or None,
-                    "category": entry.get("category") or classify_schedule_category(title),
-                    "trustBadge": entry.get("trustBadge") or "NEWS",
-                    "startTime": iso_utc(s_dt),
-                    "endTime": iso_utc(e_dt) if e_dt and e_dt >= s_dt else None,
-                    "isAllDay": True,
-                    "location": entry.get("location") or None,
-                    "sourceUrl": entry.get("sourceUrl") or None,
+                    "id": fid,
+                    "sourceChannel": "POPUP_COLLAB",
+                    "category": "GOODS",
+                    "trustBadge": "OFFICIAL",
+                    "title": f"[{target['label']}] {title}",
+                    "summary": f"{target['label']} 공식 굿즈{price_str}",
+                    "contentUrl": product_url,
+                    "thumbnailUrl": img_url,
+                    "publishedAt": iso_utc(pub_dt),
+                    "isLive": False,
+                    "memberTag": target["default_member"] or detect_single_member(title),
                 }
             )
-        print(f"[OK] Gemini Helium API key verified! Extracted {len(out)} dated event(s) from press headlines.")
-        return out
-    except urllib.error.HTTPError as exc:
-        err_body = ""
+
+        if not extracted:
+            for m in re.finditer(
+                r'<a[^>]+href="(/product/[^/"]+/(\d+)/[^"]*)"[^>]*>\s*<img[^>]+src="([^"]+)"[^>]+alt="([^"]+)"',
+                raw_html,
+                re.I | re.S,
+            ):
+                href, pid, raw_img, raw_alt = m.group(1), m.group(2), m.group(3), m.group(4)
+                fid = f"store_{target['store_id']}_{pid}"
+                if fid in seen_ids:
+                    continue
+                seen_ids.add(fid)
+                product_url = _normalize_url(target["base"], href)
+                img_url = _normalize_url(target["base"], raw_img)
+                title = html.unescape(raw_alt).strip()
+                if not product_url or not title:
+                    continue
+                pub_dt = _parse_cafe24_date_from_img(img_url or "", now_kst - timedelta(days=2))
+                if pub_dt > now_kst:
+                    pub_dt = now_kst
+                extracted.append(
+                    {
+                        "id": fid,
+                        "sourceChannel": "POPUP_COLLAB",
+                        "category": "GOODS",
+                        "trustBadge": "OFFICIAL",
+                        "title": f"[{target['label']}] {title}",
+                        "summary": f"{target['label']} 공식 MD 상품",
+                        "contentUrl": product_url,
+                        "thumbnailUrl": img_url,
+                        "publishedAt": iso_utc(pub_dt),
+                        "isLive": False,
+                        "memberTag": target["default_member"] or detect_single_member(title),
+                    }
+                )
+
+        extracted.sort(key=lambda x: (x["publishedAt"], x["id"]), reverse=True)
+        items.extend(extracted[: target["limit"]])
+
+    if items:
+        print(f"[OK] Official stores collected {len(items)} product(s) from reministore & helloiamwoni.")
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 5C. Official Meta Instagram Graph API (Business Discovery — 100% ToS Compliant)
+# ---------------------------------------------------------------------------
+def collect_instagram_business_discovery(now_kst: datetime) -> list[dict[str, Any]]:
+    access_token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+    ig_user_id = os.environ.get("IG_USER_ID", "").strip()
+    if not access_token or not ig_user_id:
+        return []
+
+    targets = [
+        ("rescene_official", "RESCENE 공식 인스타"),
+        ("remini.friends", "레미니 공식 인스타"),
+    ]
+    items: list[dict[str, Any]] = []
+    graph_version = os.environ.get("META_GRAPH_VERSION", "v22.0").strip() or "v22.0"
+
+    for username, label in targets:
+        fields = (
+            f"business_discovery.username({username})"
+            "{username,name,media.limit(12){id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp}}"
+        )
+        qs = urllib.parse.urlencode({"fields": fields, "access_token": access_token})
+        url = f"https://graph.facebook.com/{graph_version}/{ig_user_id}?{qs}"
         try:
-            err_body = exc.read().decode("utf-8", errors="ignore")[:300]
-        except Exception:
-            pass
-        print(f"[WARN] Gemini Helium HTTP {exc.code}: {err_body}")
-        return []
-    except Exception as exc:
-        print(f"[WARN] Gemini Helium extraction skipped: {exc}")
-        return []
+            raw = http_get_text(url, timeout=20)
+            payload = json.loads(raw)
+        except urllib.error.HTTPError as exc:
+            err_msg = ""
+            try:
+                err_msg = exc.read().decode("utf-8", errors="ignore")[:240]
+            except Exception:
+                pass
+            print(f"[WARN] Instagram Business Discovery ({username}) HTTP {exc.code}: {err_msg}")
+            continue
+        except Exception as exc:
+            print(f"[WARN] Instagram Business Discovery ({username}) failed: {exc}")
+            continue
+
+        bd = payload.get("business_discovery") or {}
+        media_list = (bd.get("media") or {}).get("data") or []
+        for post in media_list:
+            pid = str(post.get("id") or "").strip()
+            permalink = str(post.get("permalink") or "").strip()
+            if not pid or not permalink:
+                continue
+            caption = str(post.get("caption") or "").strip()
+            first_line = next((ln.strip() for ln in caption.splitlines() if ln.strip()), "")
+            media_type = str(post.get("media_type") or "").upper()
+            product_type = str(post.get("media_product_type") or "").upper()
+            tag_prefix = "릴스" if product_type == "REELS" or media_type == "VIDEO" else "포스트"
+
+            if username == "remini.friends":
+                title_head = f"[레미니 인스타 · {tag_prefix}]"
+            else:
+                title_head = f"[인스타 · {tag_prefix}]"
+
+            title = f"{title_head} {first_line[:70]}" if first_line else f"{title_head} @{username} 새 게시물"
+            summary = caption[:160] if caption else f"@{username} {label} 공식 게시물"
+            thumb = post.get("thumbnail_url") or (post.get("media_url") if media_type != "VIDEO" else None)
+
+            ts_raw = str(post.get("timestamp") or "").strip()
+            pub_dt = parse_iso_dt(ts_raw) or now_kst.astimezone(UTC)
+
+            items.append(
+                {
+                    "id": f"ig_bd_{pid}",
+                    "sourceChannel": "INSTAGRAM",
+                    "category": "MEMBER" if detect_single_member(caption) else "NOTICE",
+                    "trustBadge": "OFFICIAL",
+                    "title": title,
+                    "summary": summary,
+                    "contentUrl": permalink,
+                    "thumbnailUrl": thumb,
+                    "publishedAt": iso_utc(pub_dt),
+                    "isLive": False,
+                    "memberTag": detect_single_member(caption),
+                }
+            )
+
+    if items:
+        print(f"[OK] Instagram Business Discovery collected {len(items)} official post(s)/reel(s).")
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 5D. Promote Verified Direct Official SNS Links from Schedules into Feed Tabs
+# ---------------------------------------------------------------------------
+def promote_social_schedule_links(
+    schedules: list[dict[str, Any]],
+    now_utc: datetime,
+) -> list[dict[str, Any]]:
+    promoted: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    recent_cutoff = now_utc - timedelta(days=45)
+
+    for ev in schedules:
+        url = str(ev.get("sourceUrl") or "").strip()
+        if not url or not url.startswith("http") or url in seen_urls:
+            continue
+        lower_url = url.lower()
+
+        if lower_url.rstrip("/") in (
+            "https://artist.mnetplus.world/main/stg/rescene-official",
+            "https://artist.mnetplus.world/main/stg/rescene-official/tag/notice",
+            "https://www.instagram.com/rescene_official",
+            "https://x.com/resceneofficial",
+            "https://x.com/rescene_twt",
+        ):
+            continue
+
+        channel: str | None = None
+        category = "NOTICE"
+        platform_label = ""
+        if "mnetplus.world" in lower_url:
+            channel = "MNET_PLUS"
+            platform_label = "Mnet Plus 공식"
+        elif "instagram.com/" in lower_url and any(seg in lower_url for seg in ("/p/", "/reel/", "/tv/", "/stories/")):
+            channel = "INSTAGRAM"
+            platform_label = "Instagram 공식"
+        elif ("x.com/" in lower_url or "twitter.com/" in lower_url) and "/status/" in lower_url:
+            member = detect_single_member(ev.get("title") or "")
+            channel = "X_MEMBER" if ("rescene_twt" in lower_url or member is not None) else "X_OFFICIAL"
+            category = "MEMBER" if channel == "X_MEMBER" else "NOTICE"
+            platform_label = "X 멤버 소통" if channel == "X_MEMBER" else "X 공식 안내"
+        if not channel:
+            continue
+
+        start_dt = parse_iso_dt(ev.get("startTime"))
+        if start_dt and start_dt < recent_cutoff:
+            continue
+
+        seen_urls.add(url)
+        pub_dt = start_dt if (start_dt and start_dt <= now_utc) else (now_utc - timedelta(minutes=len(promoted) * 15 + 5))
+        title = str(ev.get("title") or "").strip()
+        member_tag = detect_single_member(f"{title} {ev.get('description') or ''}")
+        fid = hashlib.md5(f"social_{channel}_{url}".encode()).hexdigest()[:12]
+
+        promoted.append(
+            {
+                "id": f"social_{fid}",
+                "sourceChannel": channel,
+                "category": category,
+                "trustBadge": ev.get("trustBadge") or "OFFICIAL",
+                "title": title,
+                "summary": ev.get("description") or f"{platform_label} 원문 링크",
+                "contentUrl": url,
+                "thumbnailUrl": None,
+                "publishedAt": iso_utc(pub_dt),
+                "isLive": False,
+                "memberTag": member_tag,
+            }
+        )
+
+    if promoted:
+        print(f"[OK] Promoted {len(promoted)} direct official Mnet Plus/X/Instagram link(s) to feed.")
+    return promoted
 
 
 # ---------------------------------------------------------------------------
@@ -752,7 +1086,6 @@ def merge_schedules(
         c_date = kst_date_str(cand)
         e_date = kst_date_str(existing)
 
-        # Popup duplicate check: if both are popups overlapping around same end date & location
         if ("팝업" in cand["title"] or "popup" in cand["title"].lower()) and (
             "팝업" in existing["title"] or "popup" in existing["title"].lower()
         ):
@@ -764,22 +1097,18 @@ def merge_schedules(
                 ):
                     return True
 
-        # Anniversary dedupe (e.g. Blip "RESCENE 데뷔 3주년" vs our "RESCENE 데뷔 3주년 기념일")
         if cand["category"] == "ANNIVERSARY" and existing["category"] == "ANNIVERSARY" and c_date == e_date:
             if ("데뷔" in cand["title"] and "데뷔" in existing["title"]) or (c_key[:8] == e_key[:8]):
                 return True
 
-        # Same date + high title overlap
         if c_date == e_date and (c_key == e_key or (len(c_key) >= 6 and (c_key in e_key or e_key in c_key))):
             return True
         return False
 
-    # Priority order: curated -> anniversaries -> blip -> reminder -> ai -> news -> youtube
     for group in (curated, anniversaries, blip, reminder, ai_extracted, news_extracted, youtube):
         for cand in group:
             matched_existing = next((ex for ex in merged if is_duplicate(cand, ex)), None)
             if matched_existing is not None:
-                # Enrich existing entry if candidate has a better direct official URL or endTime
                 ex_url = str(matched_existing.get("sourceUrl") or "")
                 cand_url = str(cand.get("sourceUrl") or "")
                 if (not ex_url or "blip.kr" in ex_url or "reminder.io.kr" in ex_url) and cand_url and "blip.kr" not in cand_url and "reminder.io.kr" not in cand_url:
@@ -797,16 +1126,31 @@ def merge_schedules(
 
 def merge_feeds(
     curated_feeds: list[dict[str, Any]],
+    instagram_feeds: list[dict[str, Any]],
+    social_promoted: list[dict[str, Any]],
+    store_feeds: list[dict[str, Any]],
     youtube_feeds: list[dict[str, Any]],
     news_feeds: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
     by_id: dict[str, dict[str, Any]] = {}
-    for group in (curated_feeds, youtube_feeds, news_feeds):
+    has_real_ig = len(instagram_feeds) > 0
+    has_real_mnet = any(it.get("sourceChannel") == "MNET_PLUS" for it in social_promoted)
+    has_real_x = any(it.get("sourceChannel") in ("X_OFFICIAL", "X_MEMBER") for it in social_promoted)
+
+    for group in (instagram_feeds, social_promoted, store_feeds, youtube_feeds, news_feeds, curated_feeds):
         for item in group:
-            by_id.setdefault(item["id"], item)
+            fid = item["id"]
+            if fid == "hub_instagram_official" and has_real_ig:
+                continue
+            if fid == "hub_mnet_notice" and has_real_mnet:
+                continue
+            if fid == "hub_x_official" and has_real_x:
+                continue
+            by_id.setdefault(fid, item)
+
     items = list(by_id.values())
     items.sort(key=lambda x: x.get("publishedAt") or "", reverse=True)
-    return items[:80]
+    return items[:120]
 
 
 def main() -> None:
@@ -831,6 +1175,14 @@ def main() -> None:
     if yt_feeds:
         sources.append("YOUTUBE_RSS")
 
+    ig_feeds = collect_instagram_business_discovery(now_kst)
+    if ig_feeds:
+        sources.append("INSTAGRAM_GRAPH_API")
+
+    store_feeds = collect_official_store_products(now_kst)
+    if store_feeds:
+        sources.append("OFFICIAL_STORES")
+
     blip_schedules = collect_blip_schedules()
     if blip_schedules:
         sources.append("BLIP_SCHEDULE")
@@ -845,7 +1197,7 @@ def main() -> None:
 
     ai_schedules = extract_events_with_gemini_helium(news_feeds, now_kst)
     if ai_schedules:
-        sources.append("GEMINI_HELIUM_AI")
+        sources.append("GEMINI_AI")
 
     if curated_events:
         sources.append("POPUP_CURATED")
@@ -861,7 +1213,18 @@ def main() -> None:
         ai_extracted=ai_schedules,
         anniversaries=anniversaries,
     )
-    all_feeds = merge_feeds(curated_feeds, yt_feeds, news_feeds)
+    social_promoted = promote_social_schedule_links(all_schedules, now_utc)
+    if social_promoted:
+        sources.append("OFFICIAL_SNS_LINKS")
+
+    all_feeds = merge_feeds(
+        curated_feeds=curated_feeds,
+        instagram_feeds=ig_feeds,
+        social_promoted=social_promoted,
+        store_feeds=store_feeds,
+        youtube_feeds=yt_feeds,
+        news_feeds=news_feeds,
+    )
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
     generated_at = iso_utc(now_utc)

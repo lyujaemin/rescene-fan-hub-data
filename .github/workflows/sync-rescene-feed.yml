@@ -38,6 +38,8 @@ jobs:
       - name: Run multi-source RESCENE collector
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
           python3 scripts/collect_rescene_data.py \
             --curated data/curated_events.json \
