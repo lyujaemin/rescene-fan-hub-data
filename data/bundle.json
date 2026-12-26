@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T09:39:04Z",
+  "generatedAt": "2026-12-26T16:10:06Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -22,7 +22,7 @@
       "summary": "위드뮤 공식 2027 시즌그리팅 발매 기념 대면 팬사인회",
       "contentUrl": "https://artist.mnetplus.world/main/stg/rescene-official/contents/6af686fbcca8df50a046b605",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-26T08:19:04Z",
+      "publishedAt": "2026-12-26T14:50:06Z",
       "isLive": false,
       "memberTag": null
     },
@@ -35,7 +35,85 @@
       "summary": "2027 RESCENE CONCERT 〈NOTES : BLOOMING〉 IN SEOUL 📌 공연 일정 2027년 2월 19일(금) - 2월 21일(일), 총 3일간 📌 공연 장소 서울 올림픽공원 올림픽홀 *본 공연의 티켓 예매는 쿠팡플레이 모바일 앱을 통해 진행되며, 상세 예매 일정 및 관련 안내 사항은 추후 공개될 예정입니다. 🔗 관련 SNS 링크 https://x.com/CoupangPl",
       "contentUrl": "https://x.com/CoupangPlay/status/2120311020577239430?a=A7oxISr_FSCiksFmpl0&s=20",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-26T08:04:04Z",
+      "publishedAt": "2026-12-26T14:35:06Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_95238728be7a",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느 리브x메이, 화사한 미소에 시선 집중 [포토엔HD]",
+      "summary": "뉴스엔 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJNF9aSzJPbjJyQjZkc0I4WnBGLVBwZ2d3c2Z1eHUzMFhUVF9qVlBOcnJGQm1fWG1WX3hsSGNwb1laeUFCMGlYTzFWNlF2QTEySFdvcVZzMlJnVFdBQ3JnM0FpekszUV9X?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-26T14:30:13Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_cbd39f636346",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "[포토] 리센느, '사랑스러움 가득한 모습에 눈길' (KBS 연예대상)",
+      "summary": "한국경제 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91X05WQ0g3RTExeE9fREFvRzlQN3paU2V4YWpLVHRwOHNHenRxUElFSjhrR3cyQWQ0Tzl0Z21Cd3l5MXFueFdiUWF3RFdBZldzWXhWQkZISjI5QQ?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-26T13:40:29Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_34cd051c5c55",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느(RESCENE), '시상식도 잘 부탁해! 리센느가 보고싶어한 연예인은?' [영상]",
+      "summary": "스타뉴스 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DaDViUXZ6azAtY1I0NEpIRkltUjdvYXpKLV9aYW5UOVFzWFRZMXBuS2VwaUxoS1ZzQUU5VkJlcnd6WE1QenJtek41cEZBbGk3NUZVUDlYOGVaenM1dnJTQ2xJM1BONEhORVd1Ym5XMXZlVnM?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-26T13:23:05Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_69fb4cf97668",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "[사진]리센느,'상큼발랄 야호'",
+      "summary": "Chosunbiz · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOE1KR2YzY2hIZFdvajFYR2dzOGlSNTE5alJHaDJVNUNxdTh6TndtREtrNmFRT3BUOFkycmZILWlEVDRuMzg2WmpzYjNIdHVjQ3VDa0VVem5DeHdVbDctTDlRM1Z4OVlNQjF2YXQwbkRxQk1UTkkzdlFiWGpmdFo4ZE1wMEhxQ3ZGdVlnVFo0VlNtdE1UZVc3VUNNONIBrwFBVV95cUxOR1UtbUNjSHBvcVpGZms5elhUb05vY1plSURCc2VQZlpCaWVQNENBdU8xc1dKX0ZhYVlRY0NnZkxOWUxWNURsblZDdDNNaFAxRFZfY1I2bnBvSUdGY0RMRFZGSXZnZjlXZzhGNzIyME9ITkxhY0tBNzdDNm9zUDZTQjVLb2VYNFY4aTFZZER0bUNvejFEUW5YMUc0SF9qaGx2RVBib2lvZzdXZGtyNERJ?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-26T13:07:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_c8c587265ffd",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "'요즘 대세' 리센느 '연예대상도 접수' [TF사진관]",
+      "summary": "더팩트 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NMkVwWDVVQzFPN2Z2QUVnMDhTUnktdk9iVXJCYlc1ZjVBSUt1YzlaMl9NLWppVzMzZ3lCYUVBdmJaVU9sb3dZOFFXTmpCMFo5RWllWGU1WTRjR25hdHfSAVhBVV95cUxQQTh0ZF9ROWZDdGROX2Nrc25qMVl1R0Z6cGN5TW5NQm1RalE2eDFLSXo1bUNRdGNMTVlCZWwwdE9kWVQ4ZTFwcW9BeHY5SUVFVmdOV2tIRUY2?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-26T12:59:45Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "yt_BJYMiM8J7eM",
+      "sourceChannel": "YOUTUBE_OFFICIAL",
+      "category": "YOUTUBE",
+      "trustBadge": "OFFICIAL",
+      "title": "#최정은 님에게 빠져들지 Do you? @izna_offcl",
+      "summary": "RESCENE 공식 유튜브",
+      "contentUrl": "https://www.youtube.com/shorts/BJYMiM8J7eM",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/BJYMiM8J7eM/hqdefault.jpg",
+      "publishedAt": "2026-12-26T12:02:20Z",
       "isLive": false,
       "memberTag": null
     },
@@ -53,19 +131,6 @@
       "memberTag": null
     },
     {
-      "id": "news_d992b6e34c9e",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "‘KBS 연예대상’ 전현무→박서진 대상 도전, 이찬원·유재석·성리·리센느 등 총출동",
-      "summary": "비즈엔터 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xd1ZxcnotQUdDWFJsY1phZnY4RjA5YVpMOG9UQVMxZGZQT1VzaVhnc2YyTzY4S2RkVWtxZ0h2SGQ3NkRFWTdnZFRmMlNxZXltbDRRNDR3?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-26T00:34:55Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
       "id": "news_700c0314cd13",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
@@ -77,19 +142,6 @@
       "publishedAt": "2026-12-25T23:37:00Z",
       "isLive": false,
       "memberTag": "WONI"
-    },
-    {
-      "id": "news_6ac65dd36656",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "기안84와 동행 마무리…유스피어, '제2의 리센느' 도약 도전 [N초점]",
-      "summary": "뉴스1 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ROGtlOUY5TE16SE9mYjM0VUc0RUYwVUw0ZEtfVl9yNThHX2UtSHE3bVprVFR5N3ZJRHk2bldhX1JReHhBT3BfVEg5RktCLXZLMnF6U1Bpbw?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-25T22:00:00Z",
-      "isLive": false,
-      "memberTag": null
     },
     {
       "id": "yt__Mn-LZbz9X8",
@@ -131,19 +183,6 @@
       "memberTag": null
     },
     {
-      "id": "news_eb58f1c367c6",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "김성규, 악역 카리스마 어디 갔어?…알고 보니 리센느 찐팬 (전참시)",
-      "summary": "스포츠동아 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JbnZrbVUxQXY4SDFRNFpnTEY2MHpubEhjbk5RT2tYemVxOVNFbEZnMlM2UU9CUEIwTUVOZDZkWGl0LV84ZGlPdEZ3Rk5mam9xVGc5MERJS2F4VUJiMzlwQUNWQlJjNXlpZ2FkZjFR?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-25T06:00:00Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
       "id": "yt_1lplrn-CZW4",
       "sourceChannel": "YOUTUBE_OFFICIAL",
       "category": "YOUTUBE",
@@ -153,19 +192,6 @@
       "contentUrl": "https://www.youtube.com/watch?v=1lplrn-CZW4",
       "thumbnailUrl": "https://i2.ytimg.com/vi/1lplrn-CZW4/hqdefault.jpg",
       "publishedAt": "2026-12-25T02:59:09Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
-      "id": "news_dc31d5fdf219",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "[포토+] 리센느, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
-      "summary": "한국경제 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qT2gwU0RUQ1FtMzduQjB0cENfWWJsTlE0Z2tpeVhCNkZxeVp3VnEwUnprdjc4eFROQlhqamdLcndXVlgyOTk3SEVqY1R5UTdJc25nZmZBTEc2QQ?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-24T12:55:52Z",
       "isLive": false,
       "memberTag": null
     },
@@ -365,6 +391,19 @@
       "memberTag": null
     },
     {
+      "id": "news_d6a1158aae2d",
+      "sourceChannel": "NEWS",
+      "category": "GOODS",
+      "trustBadge": "POPUP_COLLAB",
+      "title": "성수동을 물들인 리센느의 향기",
+      "summary": "우먼스토리뉴스 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5Z2s1TXhXY2xaRFFSOHcxY0FFb2tKTHA5dXpXZG5pbFBtOTZ2MktlNk1nZ1IxTHVIWmVudHVWMy1aeDNpVV9iaW9TQ1hOYnd1NFdFUGxSc1UzZzhQTkp5dXNFU3FaOFlHT0o2aTA5dw?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-21T15:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
       "id": "yt_chZQG5Uw4iA",
       "sourceChannel": "YOUTUBE_OFFICIAL",
       "category": "YOUTUBE",
@@ -495,19 +534,6 @@
       "memberTag": "WONI"
     },
     {
-      "id": "news_e098c4967b32",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "리센느 원이, 돌연 일정 중단…“예정된 팬사인회 불참” 무슨 일",
-      "summary": "twig24.com · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFdfNHMyYXJxMEdLX2MzZXN6Wkk5VGtCX2pJWUlXZ1NMMTc2c1k5eWVIY3B5MmtpUG1SWEpTWlBOU1RXdXYzaGhzMmc4ZDFvMkhJRG5qLXU0cjhqbUMxVkV6X1Z6TDhuZDFpel9iXzdxRDZmaHBzbE5ndFExczFYa1pTbmQ?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-19T05:20:42Z",
-      "isLive": false,
-      "memberTag": "WONI"
-    },
-    {
       "id": "news_5fc1a0515cba",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
@@ -519,19 +545,6 @@
       "publishedAt": "2026-12-19T03:51:00Z",
       "isLive": false,
       "memberTag": "WONI"
-    },
-    {
-      "id": "news_368bb44322d2",
-      "sourceChannel": "POPUP_COLLAB",
-      "category": "GOODS",
-      "trustBadge": "POPUP_COLLAB",
-      "title": "리센느, 광고계 블루칩 부상... 화장품 넘어 향수까지 영역 확장",
-      "summary": "시장경제신문 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlRDc0RkZEc1gzcHktV29sWm9pdzNiZDJKRWNjTkJEd3RyX1g3bUtTYmVHN2g0WUtLbXlIaFVoZEk0ZU0tMlBjaUFIczJGOGRGR2RaX1d2TU56TzdHcjVRbWVsa0FpTWJWem5uZW1wX3Q?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-18T16:56:47Z",
-      "isLive": false,
-      "memberTag": null
     },
     {
       "id": "news_4a802b960448",
@@ -555,20 +568,7 @@
       "summary": "신문고뉴스 · 실시간 기사",
       "contentUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByQklTZEY2eWVIUkg3Z0hoc09IcFdNMUVibFJSUFdPMjhhNTdLSW5fdjBOTEwxTGxSX2twM245YWFrZTB2NUJV?oc=5",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-18T06:12:00Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
-      "id": "yt_k5ksIjQ3_AM",
-      "sourceChannel": "YOUTUBE_OFFICIAL",
-      "category": "YOUTUBE",
-      "trustBadge": "OFFICIAL",
-      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #리즈 선배님@IVEstarship",
-      "summary": "RESCENE 공식 유튜브",
-      "contentUrl": "https://www.youtube.com/shorts/k5ksIjQ3_AM",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/k5ksIjQ3_AM/hqdefault.jpg",
-      "publishedAt": "2026-12-17T08:00:21Z",
+      "publishedAt": "2026-12-18T08:00:00Z",
       "isLive": false,
       "memberTag": null
     },
@@ -1795,16 +1795,16 @@
       "sourceUrl": "https://x.com/CoupangPlay/status/2132267748692787380?a=FZEPyFug7GR299R57u0&s=20"
     },
     {
-      "id": "ai_sched_a9d974aa61f0",
-      "title": "쿠팡플레이·리센느 첫 단독 콘서트 (추가 공연: 대전·광주·부산)",
-      "description": "5분 만에 전석 매진된 리센느의 첫 단독 콘서트 및 대전·광주·부산 추가 공연 확정",
+      "id": "ai_sched_241d254d4eea",
+      "title": "리센느 첫 단독 콘서트 및 추가 공연",
+      "description": "리센느의 데뷔 첫 단독 콘서트 전석 매진 및 대전·광주·부산 추가 공연 확정",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-14T01:00:00Z",
       "endTime": null,
       "isAllDay": true,
-      "location": "대전, 광주, 부산",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PYUgtMm9ka2t6N2NaUlhwa0NFVUEwcU9KQXN6NzN3eUhTYmVDUzQzU0hNQ040ODF4eTVGUHZpcEQ2cmJtQ1h1cWN2NERfSTNtNWc?oc=5"
+      "location": "서울 및 대전, 광주, 부산",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4waDllaW54RFhuQkFrQzNxQnFwQ1FTNUlmOF90U09FMHpPYzdfM2Z5NmR3YkNkU3FEalN2dnlDaklMUWRmTGVEQmY5eEJqTFY2ajJiZGRMR0FMLXJzZ0JwbNIBeEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTQ?oc=5"
     },
     {
       "id": "blip_1156202",
@@ -1843,18 +1843,6 @@
       "sourceUrl": "https://popply.co.kr/popup/7002"
     },
     {
-      "id": "sched_yt_k5ksIjQ3_AM",
-      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #리즈 선배님@IVEstarship",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-17T08:00:21Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/k5ksIjQ3_AM"
-    },
-    {
       "id": "blip_1151906",
       "title": "<UP코노2>",
       "description": "*출연자 및 방송 시간은 방송사 사정상 변동이 있을 수 있습니다. 🔗 공개 예정 채널 https://www.youtube.com/@SBSKPOP",
@@ -1867,15 +1855,15 @@
       "sourceUrl": "https://www.youtube.com/@SBSKPOP"
     },
     {
-      "id": "ai_sched_7868c08db0ea",
-      "title": "리센느 x 디아더스테이지 협업 향수 팝업스토어",
-      "description": "세화피앤씨 플레이엑스스튜디오와 함께 성수동에서 진행되는 리센느 협업 향수 팝업스토어",
+      "id": "ai_sched_70b4b4866abb",
+      "title": "리센느 성수동 팝업스토어",
+      "description": "걸그룹 리센느와 디아더스테이지/플레이엑스스튜디오가 협업하여 성수동에서 진행하는 향수 팝업스토어",
       "category": "GOODS_RELEASE",
       "trustBadge": "POPUP_COLLAB",
       "startTime": "2026-12-18T01:00:00Z",
       "endTime": null,
       "isAllDay": true,
-      "location": "성수동",
+      "location": "서울 성수동",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByQklTZEY2eWVIUkg3Z0hoc09IcFdNMUVibFJSUFdPMjhhNTdLSW5fdjBOTEwxTGxSX2twM245YWFrZTB2NUJV?oc=5"
     },
     {
@@ -2095,18 +2083,6 @@
       "sourceUrl": "https://x.com/kpop_sbs"
     },
     {
-      "id": "ai_sched_a633b6da6ddb",
-      "title": "리센느 연말시상식 출연",
-      "description": "연말시상식 포토월 및 무대 참석",
-      "category": "BROADCAST",
-      "trustBadge": "NEWS",
-      "startTime": "2026-12-24T01:00:00Z",
-      "endTime": "2026-12-24T11:00:00Z",
-      "isAllDay": true,
-      "location": null,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fb0x3akpGWkplV2g0TVB4OG0yX2gzaXdQQmJoQTNNbDY5VHdDRzkwT2pmdzNET3V3NDJlUll1NmMtZGNIREdETHVHcDdHMFhMWktJdnNjblZlV0E?oc=5"
-    },
-    {
       "id": "blip_1151907",
       "title": "<UP코노2>",
       "description": "*출연자 및 방송 시간은 방송사 사정상 변동이 있을 수 있습니다. 🔗 공개 예정 채널 https://www.youtube.com/@SBSKPOP",
@@ -2225,6 +2201,18 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://blip.kr/artists/RESCENE/schedule"
+    },
+    {
+      "id": "sched_yt_BJYMiM8J7eM",
+      "title": "#최정은 님에게 빠져들지 Do you? @izna_offcl",
+      "description": "RESCENE 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-26T12:02:20Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "RESCENE 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/BJYMiM8J7eM"
     },
     {
       "id": "mnet_sg_261227_withmuu",
