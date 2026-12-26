@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:50:55Z",
+  "generatedAt": "2026-12-26T09:39:04Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -660,16 +660,16 @@
       "sourceUrl": "https://x.com/CoupangPlay/status/2132267748692787380?a=FZEPyFug7GR299R57u0&s=20"
     },
     {
-      "id": "ai_sched_64e87a0a3ae7",
-      "title": "리센느 첫 단독 콘서트 (추가 공연 확정)",
-      "description": "전석 매진에 따라 대전·광주·부산 추가 공연이 확정된 리센느 첫 단독 콘서트",
+      "id": "ai_sched_a9d974aa61f0",
+      "title": "쿠팡플레이·리센느 첫 단독 콘서트 (추가 공연: 대전·광주·부산)",
+      "description": "5분 만에 전석 매진된 리센느의 첫 단독 콘서트 및 대전·광주·부산 추가 공연 확정",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-14T01:00:00Z",
       "endTime": null,
       "isAllDay": true,
       "location": "대전, 광주, 부산",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16SjVFSnB5RlM3amZIbG9FN0N6dVdQTmlqcldaUFluZ1RxeEZpbVAzY2txekx6endwUnAxbUx1QWdwLWcteHJQNUJqaW5pb1NnZ1ViUEJQUllIT0JxYnfSAWNBVV95cUxNaXBPYXZkdmItVHRNZEZ6cHNQWFk3N21QcjhLVFhza2FuMF9CbTVrVVA2LW01SEtybm5RMzRKMG5MbGVxM01td1BUM1NGSHBxNzdGNkIwUTNiVWRsRDdHZTRZbjg?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PYUgtMm9ka2t6N2NaUlhwa0NFVUEwcU9KQXN6NzN3eUhTYmVDUzQzU0hNQ040ODF4eTVGUHZpcEQ2cmJtQ1h1cWN2NERfSTNtNWc?oc=5"
     },
     {
       "id": "blip_1156202",
@@ -708,18 +708,6 @@
       "sourceUrl": "https://popply.co.kr/popup/7002"
     },
     {
-      "id": "sched_yt_Zoo6GgP7lOU",
-      "title": "오랜만에 돌아온 비지보이 👩‍💻",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-17T07:00:37Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/Zoo6GgP7lOU"
-    },
-    {
       "id": "sched_yt_k5ksIjQ3_AM",
       "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #리즈 선배님@IVEstarship",
       "description": "RESCENE 공식 유튜브",
@@ -742,6 +730,18 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://www.youtube.com/@SBSKPOP"
+    },
+    {
+      "id": "ai_sched_7868c08db0ea",
+      "title": "리센느 x 디아더스테이지 협업 향수 팝업스토어",
+      "description": "세화피앤씨 플레이엑스스튜디오와 함께 성수동에서 진행되는 리센느 협업 향수 팝업스토어",
+      "category": "GOODS_RELEASE",
+      "trustBadge": "POPUP_COLLAB",
+      "startTime": "2026-12-18T01:00:00Z",
+      "endTime": null,
+      "isAllDay": true,
+      "location": "성수동",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByQklTZEY2eWVIUkg3Z0hoc09IcFdNMUVibFJSUFdPMjhhNTdLSW5fdjBOTEwxTGxSX2twM245YWFrZTB2NUJV?oc=5"
     },
     {
       "id": "blip_1156987",
@@ -814,18 +814,6 @@
       "isAllDay": false,
       "location": "RESCENE 공식 유튜브",
       "sourceUrl": "https://www.youtube.com/shorts/Jx4BKbQcZvg"
-    },
-    {
-      "id": "ai_sched_269550208fe6",
-      "title": "리센느·디아더스테이지 협업 향수 팝업스토어",
-      "description": "세화피앤씨 플레이엑스스튜디오와 함께하는 리센느 체험형 시향·음원 결합 향수 팝업스토어",
-      "category": "GOODS_RELEASE",
-      "trustBadge": "POPUP_COLLAB",
-      "startTime": "2026-12-20T01:00:00Z",
-      "endTime": null,
-      "isAllDay": true,
-      "location": "서울 성수동",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xUlVVTk84dzJUbVlZT1VXXzB6U2x4Tl9DUDY4c2ZRR1BmMGtJYndrNERFaDRhVlFTVzh3OXVxUW9aejU1SmJyV2syWDk?oc=5"
     },
     {
       "id": "rem_aae17baedc6a",
@@ -972,6 +960,18 @@
       "sourceUrl": "https://x.com/kpop_sbs"
     },
     {
+      "id": "ai_sched_a633b6da6ddb",
+      "title": "리센느 연말시상식 출연",
+      "description": "연말시상식 포토월 및 무대 참석",
+      "category": "BROADCAST",
+      "trustBadge": "NEWS",
+      "startTime": "2026-12-24T01:00:00Z",
+      "endTime": "2026-12-24T11:00:00Z",
+      "isAllDay": true,
+      "location": null,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fb0x3akpGWkplV2g0TVB4OG0yX2gzaXdQQmJoQTNNbDY5VHdDRzkwT2pmdzNET3V3NDJlUll1NmMtZGNIREdETHVHcDdHMFhMWktJdnNjblZlV0E?oc=5"
+    },
+    {
       "id": "blip_1151907",
       "title": "<UP코노2>",
       "description": "*출연자 및 방송 시간은 방송사 사정상 변동이 있을 수 있습니다. 🔗 공개 예정 채널 https://www.youtube.com/@SBSKPOP",
@@ -1054,6 +1054,30 @@
       "isAllDay": false,
       "location": "RESCENE 공식 유튜브",
       "sourceUrl": "https://www.youtube.com/shorts/_Mn-LZbz9X8"
+    },
+    {
+      "id": "sched_yt_nUlWL5vxqhY",
+      "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #설윤 선배님@NMIXXOfficial",
+      "description": "RESCENE 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-26T07:00:34Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "RESCENE 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/nUlWL5vxqhY"
+    },
+    {
+      "id": "blip_1161630",
+      "title": "<놀면 뭐하니?>",
+      "description": "'95 MBC 서울가요제 애프터 파티 🔗 관련 기사 링크 https://enews.imbc.com/News/ViewAmp/529290",
+      "category": "BROADCAST",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-26T09:30:00Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": null,
+      "sourceUrl": "https://enews.imbc.com/News/ViewAmp/529290"
     },
     {
       "id": "blip_1155239",
