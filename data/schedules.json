@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:40:37Z",
+  "generatedAt": "2026-12-26T02:50:55Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -660,16 +660,16 @@
       "sourceUrl": "https://x.com/CoupangPlay/status/2132267748692787380?a=FZEPyFug7GR299R57u0&s=20"
     },
     {
-      "id": "ai_sched_241d254d4eea",
-      "title": "리센느 첫 단독 콘서트 및 추가 공연",
-      "description": "리센느 첫 단독 콘서트 전석 매진 및 대전, 광주, 부산 등 추가 공연 개최",
+      "id": "ai_sched_64e87a0a3ae7",
+      "title": "리센느 첫 단독 콘서트 (추가 공연 확정)",
+      "description": "전석 매진에 따라 대전·광주·부산 추가 공연이 확정된 리센느 첫 단독 콘서트",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-14T01:00:00Z",
       "endTime": null,
       "isAllDay": true,
-      "location": "대전, 광주, 부산 외",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3JBSnZUbFJQQmlTdkdkd3NLWFBWQXlmS2RadXZBclVjRE1MUmZrU3ZUMGM0eHZicy1EQnMtY2d2d1RRQlhNU2t3ejVmaDFXSGtudGRUdE1HTkxPMEkxNFN1MFNlUWN5UnMtYmxiakpHcl8yMGphMDFjOEY4MTVwWg?oc=5"
+      "location": "대전, 광주, 부산",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16SjVFSnB5RlM3amZIbG9FN0N6dVdQTmlqcldaUFluZ1RxeEZpbVAzY2txekx6endwUnAxbUx1QWdwLWcteHJQNUJqaW5pb1NnZ1ViUEJQUllIT0JxYnfSAWNBVV95cUxNaXBPYXZkdmItVHRNZEZ6cHNQWFk3N21QcjhLVFhza2FuMF9CbTVrVVA2LW01SEtybm5RMzRKMG5MbGVxM01td1BUM1NGSHBxNzdGNkIwUTNiVWRsRDdHZTRZbjg?oc=5"
     },
     {
       "id": "blip_1156202",
@@ -814,6 +814,18 @@
       "isAllDay": false,
       "location": "RESCENE 공식 유튜브",
       "sourceUrl": "https://www.youtube.com/shorts/Jx4BKbQcZvg"
+    },
+    {
+      "id": "ai_sched_269550208fe6",
+      "title": "리센느·디아더스테이지 협업 향수 팝업스토어",
+      "description": "세화피앤씨 플레이엑스스튜디오와 함께하는 리센느 체험형 시향·음원 결합 향수 팝업스토어",
+      "category": "GOODS_RELEASE",
+      "trustBadge": "POPUP_COLLAB",
+      "startTime": "2026-12-20T01:00:00Z",
+      "endTime": null,
+      "isAllDay": true,
+      "location": "서울 성수동",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xUlVVTk84dzJUbVlZT1VXXzB6U2x4Tl9DUDY4c2ZRR1BmMGtJYndrNERFaDRhVlFTVzh3OXVxUW9aejU1SmJyV2syWDk?oc=5"
     },
     {
       "id": "rem_aae17baedc6a",
