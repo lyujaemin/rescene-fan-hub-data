@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:32:54Z",
+  "generatedAt": "2026-12-27T23:38:05Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -660,15 +660,15 @@
       "sourceUrl": "https://x.com/CoupangPlay/status/2132267748692787380?a=FZEPyFug7GR299R57u0&s=20"
     },
     {
-      "id": "ai_sched_fee49665a389",
-      "title": "리센느 첫 단독 콘서트 (대전·광주·부산 추가 공연 확정)",
-      "description": "쿠팡플레이와 함께하는 리센느 첫 단독 콘서트 전석 매진에 따른 대전·광주·부산 추가 공연 확정",
+      "id": "ai_sched_f82d042d04d3",
+      "title": "리센느 첫 단독 콘서트 및 대전·광주·부산 추가 공연",
+      "description": "리센느의 데뷔 첫 단독 콘서트 전석 매진으로 인한 대전, 광주, 부산 추가 공연 개최",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-14T01:00:00Z",
       "endTime": null,
       "isAllDay": true,
-      "location": "대전, 광주, 부산",
+      "location": "서울 및 대전, 광주, 부산",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16SjVFSnB5RlM3amZIbG9FN0N6dVdQTmlqcldaUFluZ1RxeEZpbVAzY2txekx6endwUnAxbUx1QWdwLWcteHJQNUJqaW5pb1NnZ1ViUEJQUllIT0JxYnfSAWNBVV95cUxNaXBPYXZkdmItVHRNZEZ6cHNQWFk3N21QcjhLVFhza2FuMF9CbTVrVVA2LW01SEtybm5RMzRKMG5MbGVxM01td1BUM1NGSHBxNzdGNkIwUTNiVWRsRDdHZTRZbjg?oc=5"
     },
     {
@@ -720,9 +720,9 @@
       "sourceUrl": "https://www.youtube.com/@SBSKPOP"
     },
     {
-      "id": "ai_sched_d2a4a9b60b0e",
-      "title": "리센느·디아더스테이지(플레이엑스스튜디오) 협업 향수 팝업스토어",
-      "description": "성수동에서 운영 중인 걸그룹 리센느와 디아더스테이지(세화피앤씨 플레이엑스스튜디오) 협업 향수 팝업스토어",
+      "id": "ai_sched_9289bdbc289f",
+      "title": "리센느 향기 성수동 팝업스토어",
+      "description": "리센느와 디아더스테이지, 플레이엑스스튜디오가 협업하여 성수동에서 진행하는 향수 팝업스토어",
       "category": "GOODS_RELEASE",
       "trustBadge": "POPUP_COLLAB",
       "startTime": "2026-12-18T01:00:00Z",
