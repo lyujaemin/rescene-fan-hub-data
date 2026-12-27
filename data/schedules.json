@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:25:15Z",
+  "generatedAt": "2026-12-27T19:32:54Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -662,14 +662,14 @@
     {
       "id": "ai_sched_fee49665a389",
       "title": "리센느 첫 단독 콘서트 (대전·광주·부산 추가 공연 확정)",
-      "description": "쿠팡플레이와 함께하는 리센느 첫 단독 콘서트 전석 매진 및 대전·광주·부산 추가 공연 확정",
+      "description": "쿠팡플레이와 함께하는 리센느 첫 단독 콘서트 전석 매진에 따른 대전·광주·부산 추가 공연 확정",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-14T01:00:00Z",
       "endTime": null,
       "isAllDay": true,
       "location": "대전, 광주, 부산",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PYUgtMm9ka2t6N2NaUlhwa0NFVUEwcU9KQXN6NzN3eUhTYmVDUzQzU0hNQ040ODF4eTVGUHZpcEQ2cmJtQ1h1cWN2NERfSTNtNWc?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16SjVFSnB5RlM3amZIbG9FN0N6dVdQTmlqcldaUFluZ1RxeEZpbVAzY2txekx6endwUnAxbUx1QWdwLWcteHJQNUJqaW5pb1NnZ1ViUEJQUllIT0JxYnfSAWNBVV95cUxNaXBPYXZkdmItVHRNZEZ6cHNQWFk3N21QcjhLVFhza2FuMF9CbTVrVVA2LW01SEtybm5RMzRKMG5MbGVxM01td1BUM1NGSHBxNzdGNkIwUTNiVWRsRDdHZTRZbjg?oc=5"
     },
     {
       "id": "blip_1156202",
@@ -720,9 +720,9 @@
       "sourceUrl": "https://www.youtube.com/@SBSKPOP"
     },
     {
-      "id": "ai_sched_a3ae28e296ba",
-      "title": "리센느 x 디아더스테이지(플레이엑스스튜디오) 협업 향수 팝업스토어",
-      "description": "걸그룹 리센느와 디아더스테이지(세화피앤씨 플레이엑스스튜디오) 협업 향수 공개 및 성수동 팝업스토어 운영",
+      "id": "ai_sched_d2a4a9b60b0e",
+      "title": "리센느·디아더스테이지(플레이엑스스튜디오) 협업 향수 팝업스토어",
+      "description": "성수동에서 운영 중인 걸그룹 리센느와 디아더스테이지(세화피앤씨 플레이엑스스튜디오) 협업 향수 팝업스토어",
       "category": "GOODS_RELEASE",
       "trustBadge": "POPUP_COLLAB",
       "startTime": "2026-12-18T01:00:00Z",
@@ -922,18 +922,6 @@
       "isAllDay": true,
       "location": null,
       "sourceUrl": "https://x.com/kpop_sbs"
-    },
-    {
-      "id": "ai_sched_a633b6da6ddb",
-      "title": "리센느 연말시상식 출연",
-      "description": "리센느 연말시상식 참석 및 무대",
-      "category": "BROADCAST",
-      "trustBadge": "NEWS",
-      "startTime": "2026-12-24T01:00:00Z",
-      "endTime": null,
-      "isAllDay": true,
-      "location": null,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fb0x3akpGWkplV2g0TVB4OG0yX2gzaXdQQmJoQTNNbDY5VHdDRzkwT2pmdzNET3V3NDJlUll1NmMtZGNIREdETHVHcDdHMFhMWktJdnNjblZlV0E?oc=5"
     },
     {
       "id": "blip_1151907",
