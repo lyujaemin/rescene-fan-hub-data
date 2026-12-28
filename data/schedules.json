@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:47:04Z",
+  "generatedAt": "2026-12-28T16:05:21Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -48,6 +48,18 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official"
     },
     {
+      "id": "sched_yt_DKDmFgXzxs8",
+      "title": "안원잘부 명장면 이모티콘2 출시!",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-10-09T02:00:23Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/DKDmFgXzxs8"
+    },
+    {
       "id": "rescene_bday_liv_2026",
       "title": "RESCENE 리브(LIV) 생일",
       "description": "리센느 리브 생일을 축하합니다",
@@ -60,6 +72,54 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official"
     },
     {
+      "id": "sched_yt_8e0FfuwOI9M",
+      "title": "ㅁㅁㅁㅁㅁㅁㅁㅁㅁㅁ",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-10-12T10:30:07Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/watch?v=8e0FfuwOI9M"
+    },
+    {
+      "id": "sched_yt_3Vb2TGjxDes",
+      "title": "언니 나 빼고 촬영 갔어?",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-10-17T08:00:11Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/watch?v=3Vb2TGjxDes"
+    },
+    {
+      "id": "sched_yt_1kHqK1oqHzc",
+      "title": "4인조 걸그룹 리센느",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-10-25T10:00:07Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/watch?v=1kHqK1oqHzc"
+    },
+    {
+      "id": "sched_yt_Ky4R8o5cTKQ",
+      "title": "원이를 찾아서 (특별편)",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-11-01T10:00:09Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/watch?v=Ky4R8o5cTKQ"
+    },
+    {
       "id": "blip_1139134",
       "title": "<PHOTOISM X 리센느> 포토이즘 및 스내피즘 오픈 안내 (Notice)",
       "description": "PHOTOISM X 리센느 ARTIST FRAME & snapism OPEN ! 포토이즘으로 리마인 부르는 echo 🔊💓 포토이즘과 스내피즘에서 리센느와 함께 소중한 추억을 남겨보세요 📸 📅 26.11.03 – 26.12.31 ONLY IN PHOTOISM",
@@ -70,6 +130,42 @@
       "isAllDay": true,
       "location": null,
       "sourceUrl": "https://blip.kr/artists/RESCENE/schedule"
+    },
+    {
+      "id": "sched_yt_oR--AmI7iHc",
+      "title": "리센느 연습실 급습",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-11-03T09:00:06Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/watch?v=oR--AmI7iHc"
+    },
+    {
+      "id": "sched_yt_kfK-LENbEUo",
+      "title": "정작가의 컴백을 축하합니다",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-11-04T12:39:51Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/kfK-LENbEUo"
+    },
+    {
+      "id": "sched_yt_N3MX2W5_Zfs",
+      "title": "디즈니 영화 OST가 된 이유",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-11-17T09:00:22Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/N3MX2W5_Zfs"
     },
     {
       "id": "rescene_bday_zena_2026",
@@ -228,6 +324,18 @@
       "sourceUrl": "https://youtu.be/o6ozXTTCowU"
     },
     {
+      "id": "sched_yt_o6ozXTTCowU",
+      "title": "지금으로부터 한 달 전, 컴백을 앞둔 리센느는 꽉찬 스케쥴로 인해 쉴틈이 없어졌고, 이후 촬영이 힘들다고 들은 피디는 한 달 후에 올라갈 영상을 미리 촬영하게 되는데…",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-01T10:00:10Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/watch?v=o6ozXTTCowU"
+    },
+    {
       "id": "blip_1151904",
       "title": "<UP코노2>",
       "description": "*출연자 및 방송 시간은 방송사 사정상 변동이 있을 수 있습니다. 🔗 관련 링크 https://youtu.be/88rwuxsJbPQ",
@@ -240,6 +348,18 @@
       "sourceUrl": "https://youtu.be/88rwuxsJbPQ"
     },
     {
+      "id": "sched_yt_26K4DYPHBYY",
+      "title": "[B컷] 아니 안 궁금하다고요!!!",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-03T10:00:27Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/26K4DYPHBYY"
+    },
+    {
       "id": "blip_1152767",
       "title": "<‘PULSE’ Showcase Behind>",
       "description": "🔗 관련 링크 https://www.youtube.com/watch?v=LE9uSfzVJp8",
@@ -250,6 +370,18 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://www.youtube.com/watch?v=LE9uSfzVJp8"
+    },
+    {
+      "id": "sched_yt_iNK0cemCZA8",
+      "title": "게임에서 원이 만나기",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-04T09:00:05Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/iNK0cemCZA8"
     },
     {
       "id": "blip_1153460",
@@ -274,6 +406,18 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://x.com/aaa2026_11th"
+    },
+    {
+      "id": "sched_yt_U7ZZYmDRVus",
+      "title": "드디어 만난 원이와 피디",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-05T09:00:38Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/U7ZZYmDRVus"
     },
     {
       "id": "blip_1153363",
@@ -309,6 +453,18 @@
       "endTime": null,
       "isAllDay": false,
       "location": null,
+      "sourceUrl": "https://www.youtube.com/watch?v=fnL5kiz1Q6I"
+    },
+    {
+      "id": "sched_yt_fnL5kiz1Q6I",
+      "title": "원이가 예측한 미래",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-06T08:00:07Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
       "sourceUrl": "https://www.youtube.com/watch?v=fnL5kiz1Q6I"
     },
     {
@@ -468,6 +624,18 @@
       "sourceUrl": "https://www.youtube.com/watch?v=JSSeRwunfDI"
     },
     {
+      "id": "sched_yt_JSSeRwunfDI",
+      "title": "연말기념 멤버별로 선물주기",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-13T08:00:06Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/watch?v=JSSeRwunfDI"
+    },
+    {
       "id": "blip_1156481",
       "title": "[LIVE] <오랜만에 까나리즈🤍🩵💜>",
       "description": "🔗 관련 링크 https://www.youtube.com/live/lnoilhv6kTE",
@@ -492,9 +660,9 @@
       "sourceUrl": "https://x.com/CoupangPlay/status/2132267748692787380?a=FZEPyFug7GR299R57u0&s=20"
     },
     {
-      "id": "ai_sched_fee49665a389",
-      "title": "리센느 첫 단독 콘서트 (대전·광주·부산 추가 공연 확정)",
-      "description": "쿠팡플레이와 함께하는 리센느의 첫 단독 콘서트 추가 공연 확정 소식",
+      "id": "ai_sched_79de8e153d4d",
+      "title": "리센느 첫 단독 콘서트 및 추가 공연(대전·광주·부산)",
+      "description": "쿠팡플레이와 함께하는 리센느 첫 단독 콘서트 매진에 따른 대전·광주·부산 추가 공연 확정",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-14T01:00:00Z",
@@ -552,9 +720,9 @@
       "sourceUrl": "https://www.youtube.com/@SBSKPOP"
     },
     {
-      "id": "ai_sched_2963418ec8cf",
-      "title": "리센느·디아더스테이지 협업 향수 팝업스토어",
-      "description": "세화피앤씨 플레이엑스스튜디오와 리센느가 협업하여 진행하는 향수 팝업스토어",
+      "id": "ai_sched_d2a4a9b60b0e",
+      "title": "리센느·디아더스테이지(플레이엑스스튜디오) 협업 향수 팝업스토어",
+      "description": "성수동에서 운영되는 리센느 협업 향수 팝업스토어",
       "category": "GOODS_RELEASE",
       "trustBadge": "POPUP_COLLAB",
       "startTime": "2026-12-18T01:00:00Z",
@@ -636,6 +804,18 @@
       "sourceUrl": "https://www.youtube.com/watch?v=AGNx3m1KJOQ"
     },
     {
+      "id": "sched_yt_AGNx3m1KJOQ",
+      "title": "안녕하세요원이입니다잘부탁드립니다",
+      "description": "안원잘부 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-20T08:30:09Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "안원잘부 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/watch?v=AGNx3m1KJOQ"
+    },
+    {
       "id": "rem_6ef45744d82e",
       "title": "리센느 1000일 기념 라이브",
       "description": null,
@@ -646,18 +826,6 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://www.youtube.com/@rescene_official/live"
-    },
-    {
-      "id": "sched_yt_Hi0kFhZi3xE",
-      "title": "RESCENE (리센느) 'PULSE' Album Live",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-20T12:00:03Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/watch?v=Hi0kFhZi3xE"
     },
     {
       "id": "sched_yt_chZQG5Uw4iA",
@@ -742,18 +910,6 @@
       "isAllDay": true,
       "location": null,
       "sourceUrl": "https://x.com/kpop_sbs"
-    },
-    {
-      "id": "ai_sched_a633b6da6ddb",
-      "title": "리센느 연말 시상식 출연",
-      "description": "리센느의 연말 무대 및 시상식 참석",
-      "category": "BROADCAST",
-      "trustBadge": "NEWS",
-      "startTime": "2026-12-24T01:00:00Z",
-      "endTime": null,
-      "isAllDay": true,
-      "location": null,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fb0x3akpGWkplV2g0TVB4OG0yX2gzaXdQQmJoQTNNbDY5VHdDRzkwT2pmdzNET3V3NDJlUll1NmMtZGNIREdETHVHcDdHMFhMWktJdnNjblZlV0E?oc=5"
     },
     {
       "id": "blip_1151907",
@@ -864,6 +1020,30 @@
       "sourceUrl": "https://enews.imbc.com/News/ViewAmp/529290"
     },
     {
+      "id": "blip_1162303",
+      "title": "<📽2026 가요대전 30TH 4K (멤버) '주문 (원곡: 동방신기) (2008)>",
+      "description": "[📽2026 가요대전 30TH 4K] 이서 x 규진 x 미나미 - 주문 (원곡: 동방신기) (2008) #미나미:https://youtu.be/w8XBN5Fz9d8",
+      "category": "CONCERT",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-26T10:32:00Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": null,
+      "sourceUrl": "https://blip.kr/artists/RESCENE/schedule"
+    },
+    {
+      "id": "rem_307e655d7720",
+      "title": "무대 직캠 영상",
+      "description": null,
+      "category": "BROADCAST",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-26T10:32:00Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": null,
+      "sourceUrl": "https://youtu.be/w8XBN5Fz9d8"
+    },
+    {
       "id": "blip_1155239",
       "title": "<2026 KBS 연예대상>  축하 공연",
       "description": "*출연자 및 방송 시간은 방송사 사정상 변동이 있을 수 있습니다. 🔗관련 기사 링크 https://sports.donga.com/ent/article/all/20261210/135173947/1",
@@ -942,7 +1122,7 @@
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-27T07:40:00Z",
-      "endTime": "2026-12-28T05:19:55Z",
+      "endTime": null,
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://blip.kr/artists/RESCENE/schedule"
@@ -972,16 +1152,16 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/contents/6af686fbcca8df50a046b605"
     },
     {
-      "id": "blip_1149817",
-      "title": "MC <2026 MBC 방송연예대상>",
-      "description": "방송인 전현무와 장도연, 걸 그룹 리센느 멤버 미나미가 올해 'MBC 방송연예대상' MC로 호흡을 맞춘다. 26일 스타뉴스 취재 결과, 전현무와 장도연, 미나미는 오는 12월 29일 생방송으로 진행되는 '2026 MBC 방송연예대상' MC로 낙점됐다. 🔗 관련 기사 링크 https://www.starnewskorea.com/broadcast-show/2026/11/26/202611261141",
-      "category": "CONCERT",
+      "id": "blip_1162407",
+      "title": "<Love me>",
+      "description": "🔗 관련 링크 🔗 https://vt.tiktok.com/ZStYE3hpW/",
+      "category": "BROADCAST",
       "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-28T15:00:00Z",
-      "endTime": null,
-      "isAllDay": true,
-      "location": null,
-      "sourceUrl": "https://blip.kr/artists/RESCENE/schedule"
+      "startTime": "2026-12-28T09:00:00Z",
+      "endTime": "2026-12-28T09:41:00Z",
+      "isAllDay": false,
+      "location": "RESCENE 공식 유튜브",
+      "sourceUrl": "https://vt.tiktok.com/ZStYE3hpW/"
     },
     {
       "id": "blip_1161979",
@@ -994,6 +1174,18 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/contents/6b2c76cd4e273269f49919f5"
+    },
+    {
+      "id": "blip_1149817",
+      "title": "MC <2026 MBC 방송연예대상>",
+      "description": "방송인 전현무와 장도연, 걸 그룹 리센느 멤버 미나미가 올해 'MBC 방송연예대상' MC로 호흡을 맞춘다. 26일 스타뉴스 취재 결과, 전현무와 장도연, 미나미는 오는 12월 29일 생방송으로 진행되는 '2026 MBC 방송연예대상' MC로 낙점됐다. 🔗 관련 기사 링크 https://www.starnewskorea.com/broadcast-show/2026/11/26/202611261141",
+      "category": "CONCERT",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-29T11:50:00Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": null,
+      "sourceUrl": "https://blip.kr/artists/RESCENE/schedule"
     },
     {
       "id": "blip_1161980",
@@ -1042,6 +1234,18 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://blip.kr/artists/RESCENE/schedule"
+    },
+    {
+      "id": "rem_4d4697989f2a",
+      "title": "2026 SBS 연예대상 축하 공연",
+      "description": "공식 캘린더 수집 일정",
+      "category": "CONCERT",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2026-12-30T11:50:00Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": null,
+      "sourceUrl": "https://reminder.io.kr/schedule/2026-12/"
     },
     {
       "id": "blip_1151908",
