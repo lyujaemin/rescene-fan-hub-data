@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:28:25Z",
+  "generatedAt": "2026-12-29T22:38:50Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -662,14 +662,14 @@
     {
       "id": "ai_sched_64e87a0a3ae7",
       "title": "리센느 첫 단독 콘서트 (추가 공연 확정)",
-      "description": "첫 단독 콘서트 전석 매진에 따른 대전·광주·부산 추가 공연 확정",
+      "description": "첫 단독 콘서트 전석 매진으로 대전·광주·부산 추가 공연 확정",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-14T01:00:00Z",
       "endTime": null,
       "isAllDay": true,
-      "location": "대전, 광주, 부산",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3JBSnZUbFJQQmlTdkdkd3NLWFBWQXlmS2RadXZBclVjRE1MUmZrU3ZUMGM0eHZicy1EQnMtY2d2d1RRQlhNU2t3ejVmaDFXSGtudGRUdE1HTkxPMEkxNFN1MFNlUWN5UnMtYmxiakpHcl8yMGphMDFjOEY4MTVwWg?oc=5"
+      "location": "대전·광주·부산",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16SjVFSnB5RlM3amZIbG9FN0N6dVdQTmlqcldaUFluZ1RxeEZpbVAzY2txekx6endwUnAxbUx1QWdwLWcteHJQNUJqaW5pb1NnZ1ViUEJQUllIT0JxYnfSAWNBVV95cUxNaXBPYXZkdmItVHRNZEZ6cHNQWFk3N21QcjhLVFhza2FuMF9CbTVrVVA2LW01SEtybm5RMzRKMG5MbGVxM01td1BUM1NGSHBxNzdGNkIwUTNiVWRsRDdHZTRZbjg?oc=5"
     },
     {
       "id": "blip_1156202",
@@ -1164,9 +1164,9 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/contents/6b2c76cd4e273269f49919f5"
     },
     {
-      "id": "ai_sched_5d44783ce363",
-      "title": "SBS 연예대상 & 한터뮤직어워즈(HMA) 2026",
-      "description": "리센느 SBS 연예대상 및 한터뮤직어워즈 2026 1차 라인업 출연",
+      "id": "ai_sched_b2f8cad98779",
+      "title": "SBS 연예대상·HMA 2026 출연",
+      "description": "리센느 SBS 연예대상 및 HMA 2026 시상식 출연",
       "category": "BROADCAST",
       "trustBadge": "NEWS",
       "startTime": "2026-12-29T01:00:00Z",
@@ -1174,6 +1174,18 @@
       "isAllDay": true,
       "location": null,
       "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFTWE1MGI0VTBQR0Z5OUFmdV81c2NBZkxzOTc3NVM0cmJQS2pVYnZHeGZYZlFMN1FMWTc1X2dYcTd5ZUNoSldieU1rNjlHZmFBT1FubU5qR2FraXlkUmZBLU1wMUU3dmRCRnc?oc=5"
+    },
+    {
+      "id": "ai_sched_a51e19f6d79b",
+      "title": "MBC 연예대상 출연 (예능 신인상 수상)",
+      "description": "리센느 MBC 연예대상 출연 및 예능 신인상 수상",
+      "category": "BROADCAST",
+      "trustBadge": "NEWS",
+      "startTime": "2026-12-29T01:00:00Z",
+      "endTime": null,
+      "isAllDay": true,
+      "location": null,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE40R1BiZVVkbUhKbjhvTzh3WkI5QmFFXzlTTkVyMHJyXzg5SWQ1OVdwYjZvQzZjWVExY1lNVjZpUGpuc3NjQ2xhbjVLWWxPNm5hLWZzeWlnWkpJcnZ0dncyYXFfejN2WGJVdDV5VzJmV3NkZw?oc=5"
     },
     {
       "id": "blip_1149817",

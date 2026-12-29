@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T16:28:25Z",
+  "generatedAt": "2026-12-29T22:38:50Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -14,17 +14,30 @@
   "liveBanner": null,
   "feedItems": [
     {
-      "id": "news_3f08ac1dfca6",
+      "id": "news_a98c54f01193",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
       "trustBadge": "NEWS",
-      "title": "[ET포토] 리센느 제나, '겨울에도 활짝'",
-      "summary": "전자신문 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKS1FrSmFDb2NlVWZvUGxTYWc2NTJCN0U4Z0hPLTduUXJHcmtZak51UHdqZ09KV0E5MTFhNTZFMHlGeEx6Sk1ZUU8tdmZnUQ?oc=5",
+      "title": "리센느, 4개월 만에 1위 탈환…여전히 뜨거운 '대세' 흐름 [스타1픽]",
+      "summary": "뉴스1 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GdklLZWwtZG5YelRCdzdiTUVuQXYtbDl4ZXpObEZFZnNXMkUwQVFXWE9tQ2MxV2wyX1FMSnZaazZfX1NzMU5BMkRfVHU0dkd5UHZoRUFVcw?oc=5",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-29T15:55:28Z",
+      "publishedAt": "2026-12-29T22:00:00Z",
       "isLive": false,
-      "memberTag": "ZENA"
+      "memberTag": null
+    },
+    {
+      "id": "news_04ca0f7a905e",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "[S노트] 리센느 원이·이선민·유영우, 유튜브 운전연수에서 지상파 베스트 커플상까지 '기적의 역주행'",
+      "summary": "싱글리스트 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52cHVlNjlYeDh4dUJ2ajlwRmNjTFZUX1hDcDV6U2pIb1NmRnpCMEdMRmJVU2t0dGZGSkRSWGpGOG1WQndqeWZ2ZzRBU3JmcEF5S18yOE9SRjY2YnNiTXVWbHYxanR3dw?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-29T21:09:31Z",
+      "isLive": false,
+      "memberTag": "WONI"
     },
     {
       "id": "social_96a600a2fd9f",
@@ -35,9 +48,22 @@
       "summary": "공식 캘린더 수집 일정",
       "contentUrl": "https://artist.mnetplus.world/main/stg/rescene-official/surveys/6b29db921b78a11551c2c63f",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-29T14:38:25Z",
+      "publishedAt": "2026-12-29T20:48:50Z",
       "isLive": false,
       "memberTag": "MINAMI"
+    },
+    {
+      "id": "news_4ab2235c71fb",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "'2026 SBS 연예대상' 오늘 밤 생방송…베스티·리센느 축하무대, 송지효·김도현 시상",
+      "summary": "제민일보 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85MHQyODYzYVRGM25rVmxLNllnNURmUURWMGl6amwxYUUtZHdCNzE4WGo3ajZtTFk5NXp4SlJDbjlkaTNCLU9Yb0Y3SnAtQkR2UlBQc3ZLT0E1SFFiREdQV0ZOVEgxQzg?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-29T20:45:53Z",
+      "isLive": false,
+      "memberTag": null
     },
     {
       "id": "social_0649ac69b90e",
@@ -48,35 +74,35 @@
       "summary": "2027 RESCENE CONCERT 〈NOTES : BLOOMING〉 IN SEOUL 📌 공연 일정 2027년 2월 19일(금) - 2월 21일(일), 총 3일간 📌 공연 장소 서울 올림픽공원 올림픽홀 *본 공연의 티켓 예매는 쿠팡플레이 모바일 앱을 통해 진행되며, 상세 예매 일정 및 관련 안내 사항은 추후 공개될 예정입니다. 🔗 관련 SNS 링크 https://x.com/CoupangPl",
       "contentUrl": "https://x.com/CoupangPlay/status/2120311020577239430?a=A7oxISr_FSCiksFmpl0&s=20",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-29T14:23:25Z",
+      "publishedAt": "2026-12-29T20:33:50Z",
       "isLive": false,
       "memberTag": null
     },
     {
-      "id": "news_bf4a1e97618f",
+      "id": "news_7098de4dcc96",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
       "trustBadge": "NEWS",
-      "title": "리센느 미나미, 日서 온 엄마·여동생 공개…가족이 다 붕어빵이네 [MBC 연예대상]",
-      "summary": "마이데일리 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05WlBNQWhPajhucUdBZWlBZjBCblZ3WjFJZmpiMzZiMFZCTEI4VHprbW1sVTRFM3g3X09BMzRLT3VZZFF5X2NITmRFU3RGS203VmtzcXdPRWE4Q0xudFBlVw?oc=5",
+      "title": "[ET포토] 리센느 미나미, '오늘의 MC'",
+      "summary": "전자신문 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uS1dRUkNBQnZRc1VIeTBUTnA5aGlBX2oyZ3hORTR2cTRWMVF1alJqX0xtRUdPUTRUUVp6blJFQmcxY055dXFWak91T3p1QQ?oc=5",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-29T13:04:45Z",
+      "publishedAt": "2026-12-29T15:46:11Z",
       "isLive": false,
       "memberTag": "MINAMI"
     },
     {
-      "id": "news_946544ad0dfc",
+      "id": "news_87c7b024cbcc",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
       "trustBadge": "NEWS",
-      "title": "리센느, 전지적 참견시점 많이 사랑해주세요",
-      "summary": "뉴스1 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oUUJkNVMxdU1qaFlnamFiaVJQYnhkaE55RklYVXpsVmhTN3MtTUpTQ0ZUT0tDY2hSNEJqVXRib2VIMV9jUW53bkhQZw?oc=5",
+      "title": "[포토] 리센느 원이 ‘미소로 인사’",
+      "summary": "mhnse.com · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmVrSWJiMHJiTmhrOXVlZWVrT3k2OGtWYnpHcVFMNGFCcURLWV9OUV9CSml2MjVnd0x1d3RZQkR3QWFpSFptOWZudHQtZlBRX1o2SUY5dS04ZERZdGFmZ2ZVS2xwTHZCbk9EY1hhcTliVDRqWFJIa1JMS1o2X0dUSjNVdEpTelpOcE9SYnlsZGhYczliWkR2SU1WeGdNdWQ0WmdOTzJFUmtTS3lXeGctQXNTWmNCekROT1Vr?oc=5",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-29T12:37:15Z",
+      "publishedAt": "2026-12-29T14:49:45Z",
       "isLive": false,
-      "memberTag": null
+      "memberTag": "WONI"
     },
     {
       "id": "news_915216b3be92",
@@ -90,32 +116,6 @@
       "publishedAt": "2026-12-29T12:29:34Z",
       "isLive": false,
       "memberTag": null
-    },
-    {
-      "id": "news_8031184aa2b8",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "리센느, 여자 신인상 수상…“음악·예능 한 획 긋겠다”[2026 MBC 방송연예대상]",
-      "summary": "매일경제 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6RVVURWFHSkVoMTdySnY5TmtNVWNKRTkwNUNQSjRleUFpMHE0cmh1aF9fRFJtMURfSzFHTnpWRVVlcFJydTByN2otdE1vOVlwV1FsaG1XYktva18wTmJPd3lBbElKUQ?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-29T12:20:48Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
-      "id": "news_e8fe223bd671",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "[포토] 리센느 미나미 ‘잘 나왔죠?’",
-      "summary": "mhnse.com · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fNV9TZUhLeTFreWVYTmpUQmtMQW1jQWhzbmRVdzh2QWRDMEpNaGRuSG43Z2JvOVhhVUxBOThzcG5GMzFGOWRILUh4VkYycjdmNm1oaVdSX1dDM3NmVU5XMGFiaw?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-29T11:40:44Z",
-      "isLive": false,
-      "memberTag": "MINAMI"
     },
     {
       "id": "news_5a6ecbb3e27b",
@@ -183,15 +183,28 @@
       "memberTag": null
     },
     {
-      "id": "news_f50231a5bce3",
+      "id": "news_2f66ad99b808",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
       "trustBadge": "NEWS",
-      "title": "'한터뮤직어워즈 2026' 1차 라인업...리센느·베스티·영탁·싸이커스·트리플에스·클유아",
-      "summary": "entersia.net · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtU3NVT1J2M0NNaTZIVW9WeXl0dHNOQ2JjcnAxNk1PV3lya0piWVJUSjBsbGdZLUJQWjZFZ2xNaktWZmdCdUE2MkNvSkk4V19Rbjk0?oc=5",
+      "title": "리센느·베스티·영탁 출격…'한터뮤직어워즈 2026' 1차 라인업 공개",
+      "summary": "YTN star · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCUkpYd0tNaWp6clVlWTczcEJSSTFUVG9lOW9sZWg1bDZMYTVZc1FrQ0F3NU14TFAzeXR0Z2x2QUxJN0Nya2tESm9CSTdsWm5XY2pqQnRhbEtLYTdRclBj?oc=5",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-29T01:23:14Z",
+      "publishedAt": "2026-12-29T05:30:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_93a235e72960",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "'역주행 주역' 리센느·베스티, 나란히 '한터뮤직어워즈' 뜬다!",
+      "summary": "전자신문 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yRlY4QmZGNzFUQ2djazQtcndTRmNLTTg1NmxRYWJFY0trVWVqMURINjR1MzJoRV9DRmxhNzdzRkkyTENxU3AwODN5dzFxQQ?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-29T01:49:52Z",
       "isLive": false,
       "memberTag": null
     },
@@ -205,19 +218,6 @@
       "contentUrl": "https://artist.mnetplus.world/main/stg/rescene-official/contents/6b2c76cd4e273269f49919f5",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-29T01:00:00Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
-      "id": "news_069f68787847",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "리센느·베스티·영탁…‘HMA 2026’ 1차 라인업 공개",
-      "summary": "스포츠경향 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DSDREVi03Mm1vRGVkR1ZoSVJ2UFI1MU1IcGZzckw4WktSOWFBVUNUbk9JR0xBYXhkZXVVN2pZZ09leWlxSEtZaHV1aVJORjJVWms0UGM0SVB1Z000a1HSAWNBVV95cUxOZXBRNGEzMmFycDZwclB0LTFleEp4X2pIdEYtOWd0QW1mZ2doT1RzOTF1VHlHU0hibWhqRVdBX0lpWXpjWGV1aW9NWWxma2VqcVdBcUlRbktTa0xJMnl0Zk83ZUk?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-28T22:38:00Z",
       "isLive": false,
       "memberTag": null
     },
@@ -547,6 +547,19 @@
       "memberTag": null
     },
     {
+      "id": "news_0337b22ca9b7",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "‘안원잘부’ 장기 휴방 리센느 원이, 팬사인회도 불참… 소속사 “충분한 휴식 필요”",
+      "summary": "Chosunbiz · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlZ4dUZ4V0lwX1lRcUVRdndkTndSR195U3VKc1FvWU9taDdycWltWmFlRGxsOEJuREdydE1Nc0VlUVVPenVxeF90U0dFcmNuQUFITm5wZHlxT19xblQzdE5ma2tlM25nMVlvSkN2OU1hRTVKUlR2b2JCUnU5TUFHb0NvOWRSM3JOT0JCd1lDRHJ3REnSAacBQVVfeXFMTzFlUlpUdXVJTFBmQkYtWHpmVkVXT09PaGNZXzI3QWM5MDlTcVUzOGRITVk4RnZwUlNHSzl0SGhBMTlHeTV3Vks3OGlLQUhibTI4RC1ZTDhIUURiR1ZjaWExdFQ1dkZ6Q19aT0dGMl9RSTlZNm51MDM3Wk5PU1dFZHlQY2h0UkJ4Zko5a0JJUS1LY0tVSkFsa1NCTGU4Sm1LUU5fNFlmcGc?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-22T07:40:00Z",
+      "isLive": false,
+      "memberTag": "WONI"
+    },
+    {
       "id": "yt_chZQG5Uw4iA",
       "sourceChannel": "YOUTUBE_OFFICIAL",
       "category": "YOUTUBE",
@@ -742,28 +755,15 @@
       "memberTag": null
     },
     {
-      "id": "news_2d95cb26a8a5",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "쿠플, 리센느 서울 콘서트 ‘5분 매진’…단독 예매 도시 추가",
-      "summary": "지디넷코리아 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCSTY0aEZDaDNoZUFVVkJBM2hITFRjUnNzLVpsdFVSNEdfb1YyT2l1VUJhLXlLeWpHTGdjVjZNaFh6NWZjX1UtbjFkdFRWYnQzOVF1LTNB?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-14T08:00:00Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
       "id": "news_6381fa09f7f6",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
       "trustBadge": "NEWS",
-      "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연 확정",
-      "summary": "SPOTV NEWS · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQUFJ6VExiVE9sazdHZXNBcWZCTHFjREtBOWxKZVF0LU5fakRRLU90SzRjNEhOLUJmYk9DYy1iZ0hmb3lIS1pXaU9zWjQ3WFU4YTMxdVFfekhqcWpFUVFTemQyUGFXejNyUjJYSDl3V3c?oc=5",
+      "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연",
+      "summary": "뉴시스 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4waDllaW54RFhuQkFrQzNxQnFwQ1FTNUlmOF90U09FMHpPYzdfM2Z5NmR3YkNkU3FEalN2dnlDaklMUWRmTGVEQmY5eEJqTFY2ajJiZGRMR0FMLXJzZ0JwbNIBeEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTQ?oc=5",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-14T01:15:28Z",
+      "publishedAt": "2026-12-14T08:00:00Z",
       "isLive": false,
       "memberTag": null
     },
@@ -1823,14 +1823,14 @@
     {
       "id": "ai_sched_64e87a0a3ae7",
       "title": "리센느 첫 단독 콘서트 (추가 공연 확정)",
-      "description": "첫 단독 콘서트 전석 매진에 따른 대전·광주·부산 추가 공연 확정",
+      "description": "첫 단독 콘서트 전석 매진으로 대전·광주·부산 추가 공연 확정",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-14T01:00:00Z",
       "endTime": null,
       "isAllDay": true,
-      "location": "대전, 광주, 부산",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3JBSnZUbFJQQmlTdkdkd3NLWFBWQXlmS2RadXZBclVjRE1MUmZrU3ZUMGM0eHZicy1EQnMtY2d2d1RRQlhNU2t3ejVmaDFXSGtudGRUdE1HTkxPMEkxNFN1MFNlUWN5UnMtYmxiakpHcl8yMGphMDFjOEY4MTVwWg?oc=5"
+      "location": "대전·광주·부산",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16SjVFSnB5RlM3amZIbG9FN0N6dVdQTmlqcldaUFluZ1RxeEZpbVAzY2txekx6endwUnAxbUx1QWdwLWcteHJQNUJqaW5pb1NnZ1ViUEJQUllIT0JxYnfSAWNBVV95cUxNaXBPYXZkdmItVHRNZEZ6cHNQWFk3N21QcjhLVFhza2FuMF9CbTVrVVA2LW01SEtybm5RMzRKMG5MbGVxM01td1BUM1NGSHBxNzdGNkIwUTNiVWRsRDdHZTRZbjg?oc=5"
     },
     {
       "id": "blip_1156202",
@@ -2325,9 +2325,9 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/contents/6b2c76cd4e273269f49919f5"
     },
     {
-      "id": "ai_sched_5d44783ce363",
-      "title": "SBS 연예대상 & 한터뮤직어워즈(HMA) 2026",
-      "description": "리센느 SBS 연예대상 및 한터뮤직어워즈 2026 1차 라인업 출연",
+      "id": "ai_sched_b2f8cad98779",
+      "title": "SBS 연예대상·HMA 2026 출연",
+      "description": "리센느 SBS 연예대상 및 HMA 2026 시상식 출연",
       "category": "BROADCAST",
       "trustBadge": "NEWS",
       "startTime": "2026-12-29T01:00:00Z",
@@ -2335,6 +2335,18 @@
       "isAllDay": true,
       "location": null,
       "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFTWE1MGI0VTBQR0Z5OUFmdV81c2NBZkxzOTc3NVM0cmJQS2pVYnZHeGZYZlFMN1FMWTc1X2dYcTd5ZUNoSldieU1rNjlHZmFBT1FubU5qR2FraXlkUmZBLU1wMUU3dmRCRnc?oc=5"
+    },
+    {
+      "id": "ai_sched_a51e19f6d79b",
+      "title": "MBC 연예대상 출연 (예능 신인상 수상)",
+      "description": "리센느 MBC 연예대상 출연 및 예능 신인상 수상",
+      "category": "BROADCAST",
+      "trustBadge": "NEWS",
+      "startTime": "2026-12-29T01:00:00Z",
+      "endTime": null,
+      "isAllDay": true,
+      "location": null,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE40R1BiZVVkbUhKbjhvTzh3WkI5QmFFXzlTTkVyMHJyXzg5SWQ1OVdwYjZvQzZjWVExY1lNVjZpUGpuc3NjQ2xhbjVLWWxPNm5hLWZzeWlnWkpJcnZ0dncyYXFfejN2WGJVdDV5VzJmV3NkZw?oc=5"
     },
     {
       "id": "blip_1149817",
