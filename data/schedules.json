@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:05:21Z",
+  "generatedAt": "2026-12-29T00:53:34Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -660,9 +660,9 @@
       "sourceUrl": "https://x.com/CoupangPlay/status/2132267748692787380?a=FZEPyFug7GR299R57u0&s=20"
     },
     {
-      "id": "ai_sched_79de8e153d4d",
-      "title": "리센느 첫 단독 콘서트 및 추가 공연(대전·광주·부산)",
-      "description": "쿠팡플레이와 함께하는 리센느 첫 단독 콘서트 매진에 따른 대전·광주·부산 추가 공연 확정",
+      "id": "ai_sched_fee49665a389",
+      "title": "리센느 첫 단독 콘서트 (대전·광주·부산 추가 공연 확정)",
+      "description": "첫 단독 콘서트 전석 매진으로 대전·광주·부산 추가 공연 확정",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
       "startTime": "2026-12-14T01:00:00Z",
@@ -718,18 +718,6 @@
       "isAllDay": false,
       "location": null,
       "sourceUrl": "https://www.youtube.com/@SBSKPOP"
-    },
-    {
-      "id": "ai_sched_d2a4a9b60b0e",
-      "title": "리센느·디아더스테이지(플레이엑스스튜디오) 협업 향수 팝업스토어",
-      "description": "성수동에서 운영되는 리센느 협업 향수 팝업스토어",
-      "category": "GOODS_RELEASE",
-      "trustBadge": "POPUP_COLLAB",
-      "startTime": "2026-12-18T01:00:00Z",
-      "endTime": null,
-      "isAllDay": true,
-      "location": "성수동",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByQklTZEY2eWVIUkg3Z0hoc09IcFdNMUVibFJSUFdPMjhhNTdLSW5fdjBOTEwxTGxSX2twM245YWFrZTB2NUJV?oc=5"
     },
     {
       "id": "blip_1156987",
@@ -1150,6 +1138,18 @@
       "isAllDay": false,
       "location": "위드뮤 (WITHMUU)",
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/contents/6af686fbcca8df50a046b605"
+    },
+    {
+      "id": "ai_sched_e9ff2b669d81",
+      "title": "HMA 2026 (한터뮤직어워즈) 1차 라인업 출연",
+      "description": "리센느가 HMA 2026 1차 라인업에 포함됨",
+      "category": "BROADCAST",
+      "trustBadge": "NEWS",
+      "startTime": "2026-12-28T01:00:00Z",
+      "endTime": null,
+      "isAllDay": true,
+      "location": null,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DSDREVi03Mm1vRGVkR1ZoSVJ2UFI1MU1IcGZzckw4WktSOWFBVUNUbk9JR0xBYXhkZXVVN2pZZ09leWlxSEtZaHV1aVJORjJVWms0UGM0SVB1Z000a1HSAWNBVV95cUxOZXBRNGEzMmFycDZwclB0LTFleEp4X2pIdEYtOWd0QW1mZ2doT1RzOTF1VHlHU0hibWhqRVdBX0lpWXpjWGV1aW9NWWxma2VqcVdBcUlRbktTa0xJMnl0Zk83ZUk?oc=5"
     },
     {
       "id": "blip_1162407",
