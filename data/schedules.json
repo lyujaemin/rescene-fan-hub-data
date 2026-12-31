@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-31T16:12:40Z",
+  "generatedAt": "2026-12-31T22:34:30Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
     "BLIP_SCHEDULE",
     "OFFICIAL_CALENDAR",
-    "GOOGLE_NEWS_RSS",
     "POPUP_CURATED",
     "OFFICIAL_SNS_LINKS"
   ],
