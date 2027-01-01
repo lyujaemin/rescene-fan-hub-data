@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:28:09Z",
+  "generatedAt": "2027-01-01T20:45:12Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -568,9 +568,9 @@
       "description": "The 41st Golden Disc Awards with MBBank 🗓️2027.01.09(Sat)~10(Sun) 📍'VIETNAM EXPOSITION CENTER' Special Outdoor Stage 🔗 관련 SNS 링크 https://x.com/_GoldenDisc",
       "category": "CONCERT",
       "trustBadge": "OFFICIAL",
-      "startTime": "2027-01-09T15:00:00Z",
+      "startTime": "2027-01-10T11:00:00Z",
       "endTime": null,
-      "isAllDay": true,
+      "isAllDay": false,
       "location": null,
       "sourceUrl": "https://x.com/_GoldenDisc"
     },
