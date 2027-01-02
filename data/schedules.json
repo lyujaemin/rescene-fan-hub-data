@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:53:11Z",
+  "generatedAt": "2027-01-02T08:57:10Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -225,42 +225,6 @@
       "isAllDay": false,
       "location": "안원잘부 공식 유튜브",
       "sourceUrl": "https://www.youtube.com/watch?v=AGNx3m1KJOQ"
-    },
-    {
-      "id": "sched_yt_1lplrn-CZW4",
-      "title": "[Special Clip] RESCENE (리센느) 2026 크리스마스 인사ㅣChristmas Message 💌",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-25T02:59:09Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/watch?v=1lplrn-CZW4"
-    },
-    {
-      "id": "sched_yt_ByvEqpObShk",
-      "title": "산타 할아버지 안 오시면 흥입니다 😤",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-25T06:00:06Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/ByvEqpObShk"
-    },
-    {
-      "id": "sched_yt_kIgkmCKHPn0",
-      "title": "Perfect 리센느 등장 🖤",
-      "description": "RESCENE 공식 유튜브",
-      "category": "YOUTUBE_LIVE",
-      "trustBadge": "OFFICIAL",
-      "startTime": "2026-12-25T09:00:08Z",
-      "endTime": null,
-      "isAllDay": false,
-      "location": "RESCENE 공식 유튜브",
-      "sourceUrl": "https://www.youtube.com/shorts/kIgkmCKHPn0"
     },
     {
       "id": "sched_yt__Mn-LZbz9X8",
@@ -549,6 +513,42 @@
       "isAllDay": false,
       "location": "RESCENE 공식 유튜브",
       "sourceUrl": "https://www.youtube.com/shorts/K9CAaHu_piw"
+    },
+    {
+      "id": "sched_yt_gpXY-7dB3B8",
+      "title": "2026 아니고 이제 2027",
+      "description": "RESCENE 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2027-01-02T06:00:11Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "RESCENE 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/gpXY-7dB3B8"
+    },
+    {
+      "id": "sched_yt_0GEAgUgAuXA",
+      "title": "되고파 2027년 네 최애",
+      "description": "RESCENE 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2027-01-02T07:00:02Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "RESCENE 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/0GEAgUgAuXA"
+    },
+    {
+      "id": "sched_yt_m02oZi6d3lM",
+      "title": "Standing Next to You 💜",
+      "description": "RESCENE 공식 유튜브",
+      "category": "YOUTUBE_LIVE",
+      "trustBadge": "OFFICIAL",
+      "startTime": "2027-01-02T08:00:32Z",
+      "endTime": null,
+      "isAllDay": false,
+      "location": "RESCENE 공식 유튜브",
+      "sourceUrl": "https://www.youtube.com/shorts/m02oZi6d3lM"
     },
     {
       "id": "blip_1161982",
