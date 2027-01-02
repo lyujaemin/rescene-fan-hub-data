@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T20:45:12Z",
+  "generatedAt": "2027-01-02T01:53:11Z",
   "sources": [
     "YOUTUBE_RSS",
     "OFFICIAL_STORES",
@@ -21,7 +21,72 @@
       "summary": "공식 캘린더 수집 일정",
       "contentUrl": "https://x.com/CoupangPlay/status/2120311020577239430?a=A7oxISr_FSCiksFmpl0&s=20",
       "thumbnailUrl": null,
-      "publishedAt": "2027-01-01T20:25:12Z",
+      "publishedAt": "2027-01-02T01:33:11Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_441c34cb4745",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느, 소비부터 달라졌다...'한 끼 110만 원' 초호화 코스 요리 섭렵 ('전참시')",
+      "summary": "스포츠조선 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOTNqMmQ0OXprVXhhUzFqNERERHd5VFBJTE1aSF8talNCdnJnMGNfbEg5MklmclloczJSRDhfbV8tc1BVNVhVSHRTN0NMam9rMHdvTjVMYk9TRVV3MEpBaE9yWC1BZHJaOGR2d2R4NnRTSXNvUlhrWFBZdk5ibUtnTTdwamE?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-02T00:04:10Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_40eb1799b9f4",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느, 대만 가오슝서 누린 특급 대접...꾸대표가 쏜 110만원 코스 요리에 감탄 ('전지적 참견 시점')",
+      "summary": "뉴스컬처 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pLTFNcmJpZFgzWFN5NndNaFlpNkJRc3ZLMExZLS11c1ljd2hhRjAwWWRpWmNBSUN4elFWZmFIMVZCRV9ENXVjeVZYVVpjTThfTU5paFUwWnVfV0s1aWlxYVdFZFgtdw?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-01T23:45:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_afaea548d40b",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "전참시 리센느, 대만 투어",
+      "summary": "bnt뉴스 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pMGx4cEp0cXBqOEhRbm5WXzFERzI4bExpWWR1akhkVmVXVDF2Wk02STVCZjNrMjdfNnNlUnlzUFdrSnNIYlFXZjNNaFhydkpqVzA1RGVESmtNVVdsNU5qRThOd2s?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-01T23:36:27Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_09263349e621",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느, 110만 원 코스요리…가오슝 야호 나들이",
+      "summary": "톱스타뉴스 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qRjdiTXk2M04xN1lkRFU4aV9SMVgwZGFrZDEzYkdFT3VjV1otaHpEYUVZN0RXTGZ0YnYyQmNIN3hqUVZIVllFWFJ2U09MV0JRQ2RRbVNEVlhFVjRaUWZYTlBmbG1qNVE4UGI2ZGJIbnVXZw?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-01T23:35:29Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_1acffbfd354a",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "이지혜, ‘리센느 합동무대 취소’ 후..두 딸과 럭셔리 여행 떠났다",
+      "summary": "조선일보 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM3Jja2hNWmt2NEtVWTBoWWpUNUhUTGEwRDQ5U0dwUGxBTEZtYUZhY3VWTnRWM0ZDYTVxN3ZKWGFJaDBjN0VteE81YVhyU2NLZUhwdndjb3gyYzdDNDh6aGMxNlZuU3AxUnJkM2YzZEF6c1ZXamFYTmFZUmhUclc0ZngwYmFwcFp4bU9IUjVvTQ?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-01T15:40:00Z",
       "isLive": false,
       "memberTag": null
     },
@@ -117,19 +182,6 @@
       "memberTag": null
     },
     {
-      "id": "news_bc9486788d16",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "‘전참시’ 리센느, MBC 방송연예대상 2관왕 비하인드 공개",
-      "summary": "이투데이 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OVVJaeWh4V1hrVDJFM09TaGRVY0VNS2NXSzNZMVZDZWV1NVJJRTFLSGJtcURhX0h0SXhOOU5FNGt0c3JkMEtLd2lsQzhUM2o0czlyVg?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-31T04:10:00Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
       "id": "news_96bce59a2efd",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
@@ -182,32 +234,6 @@
       "memberTag": null
     },
     {
-      "id": "news_7fff068335ca",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "리센느, MBC 연예대상 2관왕 ‘대세 입증’…비하인드 최초 공개",
-      "summary": "스포츠동아 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlcXZ2aVRNYk1UcGRBTXZsMFFEM0ZjSDRIREFRZWcwN2FjRjg4NVhTNzU5czRuUmxORG9Mb0h5MzBtZC0yU2tSclZOX2ZFUmNJSi04M2RBclp3Z0M5MFlLc3I3dTZoSW16cXdzWDN3?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-30T23:55:23Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
-      "id": "news_eca8c996adec",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "'전참시' 리센느, 신인상부터 가오슝 무대까지…연말 비하인드 공개",
-      "summary": "지피코리아 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmTExWYUotRFZkSDdiczFHeUYyVElOcUJiYkVpUndKdDhYcVRCQjdvMlc0LTREeFNkU3VycU9jRTlYSjJyXzdjcjRER1FXUXBoTUNxc2tNR0xkaWVYTnpxRDFZSW5iVTJMckHSAW5BVV95cUxQSTN0OVhWS1FnSmhvejUwUXhrTGxGVXJEZ3A0UldGV3RkNWRjR1dMemVmM1h5bXRlYnpIUDVPek8yc3JMMzNkeDVFZS1SbE1IQ2xiM0dZNEkyRndOdkstOGUxbzlvMGI5UF9KbGQtdw?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-30T23:38:21Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
       "id": "news_28a652ab6774",
       "sourceChannel": "NEWS",
       "category": "NOTICE",
@@ -232,19 +258,6 @@
       "publishedAt": "2026-12-30T15:49:00Z",
       "isLive": false,
       "memberTag": null
-    },
-    {
-      "id": "news_c68d11ced22c",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "이서진, 시상식 길어 안 온다더니…리센느 원이 ‘야호’에 ‘아빠 미소’ [SBS 연예대상]",
-      "summary": "일간스포츠 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eFljVG9IX0t2Rzdzcl9fd3A2Q3pEMHNIWHdoc0dSVmZ6RUJrUkk4bHZFdTBGN0RLR09wTnMxWnZKd0Q4RnJRZ0R1aVZEaDhvaWJ4MjQ0RFZoWUE?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-30T12:15:00Z",
-      "isLive": false,
-      "memberTag": "WONI"
     },
     {
       "id": "yt_MiWQw_FD77s",
@@ -299,19 +312,6 @@
       "memberTag": null
     },
     {
-      "id": "news_e1028faed681",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "‘역주행 아이콘’ 베스티·리센느, SBS 연예대상·HMA 2026 뜬다",
-      "summary": "www.newsq.co.kr · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFTWE1MGI0VTBQR0Z5OUFmdV81c2NBZkxzOTc3NVM0cmJQS2pVYnZHeGZYZlFMN1FMWTc1X2dYcTd5ZUNoSldieU1rNjlHZmFBT1FubU5qR2FraXlkUmZBLU1wMUU3dmRCRnc?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-29T07:49:22Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
       "id": "yt_RXgOQAHKSKY",
       "sourceChannel": "YOUTUBE_OFFICIAL",
       "category": "YOUTUBE",
@@ -321,19 +321,6 @@
       "contentUrl": "https://www.youtube.com/shorts/RXgOQAHKSKY",
       "thumbnailUrl": "https://i3.ytimg.com/vi/RXgOQAHKSKY/hqdefault.jpg",
       "publishedAt": "2026-12-28T09:00:27Z",
-      "isLive": false,
-      "memberTag": null
-    },
-    {
-      "id": "news_529de9b210a3",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "‘음방 1위 AI’ 충격속, 스토리로 역주행한 리센느…2026년 가요계 키워드",
-      "summary": "동아일보 · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IQUo0bmdGTWN2WXVvcmdTcFh6dTBJUGFpWnZUZE5tVXhnd3ZlbEZVbmJQcEZoWlRZQ2JOOUpjYTRDV2NPVFJHTlMxcER0emxyak5Va05ndXAza09ZWTRTQlBZQVhCY21HaUs3OWpvVVY1QmFTZHfSAWZBVV95cUxOeDJOQUdxUzA1QTVoblRPWmFWT3hxSl9TdEdJaVV5UHJlMkp3Z09MaGdvU1NfeXIxMWhjcFNFOWVfa3NnLXQwMlM3UC1DcnFDT2xvbUlUVHhLSE8wVDJrdWpRM19EaGc?oc=5",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-28T05:17:00Z",
       "isLive": false,
       "memberTag": null
     },
@@ -598,17 +585,17 @@
       "memberTag": "WONI"
     },
     {
-      "id": "news_5fc1a0515cba",
-      "sourceChannel": "NEWS",
-      "category": "NOTICE",
-      "trustBadge": "NEWS",
-      "title": "리센느 원이, 건강 빨간불 \"감기·발열 증세로 팬사인회 불참\"",
-      "summary": "JTBC · 실시간 기사",
-      "contentUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JM2NwZk5RX1hkOGVHQzdjdFBKT2V2Z1NONHBMR1E5bmpzRW94M290OUM3LUFLZE1IYzg5VFlHOF9icnpIelEyZEJSZVloSWd0ZVpsQQ?oc=5",
+      "id": "news_368bb44322d2",
+      "sourceChannel": "POPUP_COLLAB",
+      "category": "GOODS",
+      "trustBadge": "POPUP_COLLAB",
+      "title": "리센느, 광고계 블루칩 부상... 화장품 넘어 향수까지 영역 확장",
+      "summary": "시장경제신문 · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlRDc0RkZEc1gzcHktV29sWm9pdzNiZDJKRWNjTkJEd3RyX1g3bUtTYmVHN2g0WUtLbXlIaFVoZEk0ZU0tMlBjaUFIczJGOGRGR2RaX1d2TU56TzdHcjVRbWVsa0FpTWJWem5uZW1wX3Q?oc=5",
       "thumbnailUrl": null,
-      "publishedAt": "2026-12-19T08:00:00Z",
+      "publishedAt": "2026-12-18T16:56:47Z",
       "isLive": false,
-      "memberTag": "WONI"
+      "memberTag": null
     },
     {
       "id": "news_4a802b960448",
@@ -709,6 +696,19 @@
       "title": "리센느 첫 단콘 티켓 동났다…대전·광주·부산 공연 추가 결정",
       "summary": "이데일리 · 실시간 기사",
       "contentUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3JBSnZUbFJQQmlTdkdkd3NLWFBWQXlmS2RadXZBclVjRE1MUmZrU3ZUMGM0eHZicy1EQnMtY2d2d1RRQlhNU2t3ejVmaDFXSGtudGRUdE1HTkxPMEkxNFN1MFNlUWN5UnMtYmxiakpHcl8yMGphMDFjOEY4MTVwWg?oc=5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "isLive": false,
+      "memberTag": null
+    },
+    {
+      "id": "news_6381fa09f7f6",
+      "sourceChannel": "NEWS",
+      "category": "NOTICE",
+      "trustBadge": "NEWS",
+      "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연 확정",
+      "summary": "SPOTV NEWS · 실시간 기사",
+      "contentUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQUFJ6VExiVE9sazdHZXNBcWZCTHFjREtBOWxKZVF0LU5fakRRLU90SzRjNEhOLUJmYk9DYy1iZ0hmb3lIS1pXaU9zWjQ3WFU4YTMxdVFfekhqcWpFUVFTemQyUGFXejNyUjJYSDl3V3c?oc=5",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-14T08:00:00Z",
       "isLive": false,
